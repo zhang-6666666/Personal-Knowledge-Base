@@ -22,50 +22,53 @@ $$
 
 ## 考试推荐写法
 
-> [!tip] 势能加动能，求导消交叉项，半负定再查不变集。
-> 题目未指定方法时，直接用[[李雅普诺夫直接法#二阶系统的能量法|能量法]]和 [[LaSalle 不变性原理]]，可省去线性化和特征值计算。
+**Answer**
 
-### 1 · 求平衡点
-
-令两式右端为零，得 $x_2=0$、$-x_1^3=0$，故唯一[[平衡点与稳定性|平衡点]]为原点。
-
-### 2 · 构造能量函数
-
-把 $x_1$ 看作位移、$x_2$ 看作速度。将恢复力 $-x_1^3$ 取负后对位移积分，再加上动能，取
+**Equilibrium**
 
 $$
-V(x)=\int_0^{x_1}s^3\,\mathrm ds+\frac12 x_2^2
-=\frac14 x_1^4+\frac12 x_2^2.
+\dot x_1=\dot x_2=0
+\ \Rightarrow\ x_2=0,\quad x_1^3=0
+\ \Rightarrow\ x_e=(0,0)^{\mathsf T}.
 $$
 
-显然 $V(0)=0$，$x\ne0$ 时 $V(x)>0$，且 $\|x\|\to\infty$ 时 $V(x)\to\infty$，故 $V$ [[正定性与径向无界性|正定且径向无界]]。
+**Lyapunov function**
 
-### 3 · 沿轨迹求导
+$$
+V(x)=\int_0^{x_1}s^3\,\mathrm ds+\tfrac12x_2^2
+=\tfrac14x_1^4+\tfrac12x_2^2.
+$$
+
+$V$ is positive definite and radially unbounded.
 
 $$
 \begin{aligned}
 \dot V &=x_1^3\dot x_1+x_2\dot x_2\\
-&=x_1^3x_2+x_2(-x_1^3-x_2)\\
-&=-x_2^2\le 0.
+&=x_1^3x_2+x_2(-x_1^3-x_2)=-x_2^2\le 0.
 \end{aligned}
 $$
 
-由李雅普诺夫直接法，原点稳定。由于 $x_2=0$ 时即使 $x_1\ne0$ 也有 $\dot V=0$，还需证明收敛。
+Thus the origin is stable and all trajectories are bounded.
 
-### 4 · 用 LaSalle 原理证明全局渐近稳定
+**LaSalle’s invariance principle**
 
-任取初值 $x(0)$，令 $\Omega=\{x:V(x)\le V(x(0))\}$。由于 $V$ 连续且径向无界，$\Omega$ 是紧集。又因 $\dot V\le 0$，$\Omega$ 正不变。
+$$
+E=\{x:\dot V=0\}=\{x:x_2=0\}.
+$$
 
-在 $\Omega$ 内，$\dot V=0$ 等价于 $x_2=0$。若轨迹始终留在该集合内，则
+For a trajectory to remain in $E$,
 
 $$
 x_2(t)\equiv 0
-\quad\Longrightarrow\quad
-\dot x_2=-x_1^3=0
-\quad\Longrightarrow\quad x_1=0.
+\ \Rightarrow\ \dot x_2=-x_1^3=0
+\ \Rightarrow\ x_1=0.
 $$
 
-故零导数集中的[[最大不变集]]只有原点。由 LaSalle 不变性原理，任意初值对应的轨迹均收敛到原点。结合第 3 步已证的稳定性，得**原点全局渐近稳定**。
+The largest invariant subset of $E$ is $\{0\}$. By LaSalle’s invariance principle, the origin is **globally asymptotically stable**.
+
+> [!tip] 考前速记
+> 1. [[李雅普诺夫直接法#二阶系统的能量法|能量法]]：对 $x_1^3$ 积分，再加 $\tfrac12x_2^2$。检查 $V$ 是否[[正定性与径向无界性|正定且径向无界]]。
+> 2. [[LaSalle 不变性原理]]：$\dot V=0$ 只说明此刻 $x_2=0$。要一直保持 $x_2=0$，还须 $\dot x_2=0$。代回原方程，确认[[最大不变集]]只有[[平衡点与稳定性|原点]]。
 
 ## 考后复盘
 
