@@ -1,0 +1,24 @@
+filters:
+  and:
+    - file.ext == "md"
+    - file.hasTag("矩阵理论")
+properties:
+  note.seq:
+    displayName: 顺序
+  file.name:
+    displayName: 知识点
+  note.step:
+    displayName: 步骤
+  note.question:
+    displayName: 自测问题
+views:
+  - type: table
+    name: 矩阵理论 · 四步复习
+    order:
+      - seq
+      - file.name
+      - step
+      - question
+    sort:
+      - property: seq
+        direction: ASC

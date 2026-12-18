@@ -1,0 +1,31 @@
+{
+	"nodes":[
+		{"id":"6b2aa5b5648609ac","x":-310,"y":0,"width":620,"height":120,"color":"4","type":"text","text":"## 非线性系统稳定性\n\n[[现代控制理论.canvas|现代控制理论]]　/　[[学科知识地图.canvas|返回学科知识地图]]"},
+		{"id":"fb002ecc97c71842","x":-310,"y":205,"width":620,"height":135,"color":"5","type":"text","text":"**[[平衡点与稳定性|先明确要证明什么]]**\n\n留在附近、回到平衡点、从任意初值回到平衡点，分别需要什么条件？"},
+		{"id":"230444051ef4d517","x":-740,"y":460,"width":460,"height":165,"color":"4","type":"text","text":"**01　局部线性化**\n\n计算平衡点处的雅可比矩阵，检查全部[[特征值]]的实部。哪些情况可以直接下结论？"},
+		{"id":"b5b24bf046ab8ec6","x":-740,"y":725,"width":460,"height":215,"color":"4","type":"file","file":"学科/现代控制理论/知识点/线性化判稳的边界.md","subpath":"#零特征值遗漏了什么？"},
+		{"id":"68fad5cc3704fb76","x":-740,"y":1030,"width":460,"height":95,"color":"5","type":"text","text":"[[线性化判稳的边界|判据与局限]]　·　[[特征值|复习特征值]]"},
+		{"id":"21377ac5d5728ed3","x":-230,"y":460,"width":460,"height":165,"color":"4","type":"text","text":"**02　直接构造能量函数**\n\n选正定函数，沿原系统轨迹求导。需要区分严格下降和允许导数取零两种情况。"},
+		{"id":"53507ad298aee68f","x":-230,"y":725,"width":460,"height":215,"color":"4","type":"file","file":"学科/现代控制理论/知识点/李雅普诺夫直接法.md","subpath":"#能量不增加，能推出什么？"},
+		{"id":"89cfea5be80f098d","x":-230,"y":1030,"width":460,"height":95,"color":"5","type":"text","text":"[[李雅普诺夫直接法|直接法]]　·　[[正定性与径向无界性]]"},
+		{"id":"b2ec1fd7bfba8d51","x":280,"y":460,"width":460,"height":165,"color":"4","type":"text","text":"**03　分析零导数集**\n\n当能量不增但导数可能为零，寻找紧的正不变集，排查能持续存在的运动。"},
+		{"id":"8f87629141a690d9","x":280,"y":725,"width":460,"height":215,"color":"4","type":"file","file":"学科/现代控制理论/知识点/LaSalle 不变性原理.md","subpath":"#能量不再下降时，状态会停在哪里？"},
+		{"id":"b9cce9486ad0cc46","x":280,"y":1030,"width":460,"height":95,"color":"5","type":"text","text":"[[LaSalle 不变性原理|不变性原理]]　·　[[最大不变集]]"},
+		{"id":"2bf0ff5247f83020","x":-310,"y":1250,"width":620,"height":140,"color":"4","type":"text","text":"**结论要写明范围**\n\n先区分稳定和吸引，再说明适用的初值范围。局部判据通常不足以推出全局结论。"}
+	],
+	"edges":[
+		{"id":"20dc1cc628785447","fromNode":"6b2aa5b5648609ac","toNode":"fb002ecc97c71842","fromSide":"bottom","toSide":"top","toEnd":"arrow","color":"4","label":"明确目标"},
+		{"id":"e175d2db4b88dd48","fromNode":"fb002ecc97c71842","toNode":"230444051ef4d517","fromSide":"bottom","toSide":"top","toEnd":"arrow","color":"4","label":"一阶信息"},
+		{"id":"464e554500cfff2f","fromNode":"230444051ef4d517","toNode":"b5b24bf046ab8ec6","fromSide":"bottom","toSide":"top","toEnd":"arrow","color":"4","label":"线性化判稳的边界"},
+		{"id":"cb4e33a1f8d8d39d","fromNode":"b5b24bf046ab8ec6","toNode":"68fad5cc3704fb76","fromSide":"bottom","toSide":"top","toEnd":"arrow","color":"5"},
+		{"id":"a47240be9a7545e3","fromNode":"fb002ecc97c71842","toNode":"21377ac5d5728ed3","fromSide":"bottom","toSide":"top","toEnd":"arrow","color":"4","label":"能量变化"},
+		{"id":"9badafcb51ee1ddb","fromNode":"21377ac5d5728ed3","toNode":"53507ad298aee68f","fromSide":"bottom","toSide":"top","toEnd":"arrow","color":"4","label":"李雅普诺夫直接法"},
+		{"id":"b80b784d973809a4","fromNode":"53507ad298aee68f","toNode":"89cfea5be80f098d","fromSide":"bottom","toSide":"top","toEnd":"arrow","color":"5"},
+		{"id":"baac10c9d43f334c","fromNode":"fb002ecc97c71842","toNode":"b2ec1fd7bfba8d51","fromSide":"bottom","toSide":"top","toEnd":"arrow","color":"4","label":"长期行为"},
+		{"id":"8654877da8b2c546","fromNode":"b2ec1fd7bfba8d51","toNode":"8f87629141a690d9","fromSide":"bottom","toSide":"top","toEnd":"arrow","color":"4","label":"LaSalle 不变性原理"},
+		{"id":"c4dd93d14ab4bd57","fromNode":"8f87629141a690d9","toNode":"b9cce9486ad0cc46","fromSide":"bottom","toSide":"top","toEnd":"arrow","color":"5"},
+		{"id":"c5fbf6378ce9436c","fromNode":"68fad5cc3704fb76","toNode":"2bf0ff5247f83020","fromSide":"bottom","toSide":"top","toEnd":"arrow","color":"4"},
+		{"id":"32016aa3e8ed8864","fromNode":"89cfea5be80f098d","toNode":"2bf0ff5247f83020","fromSide":"bottom","toSide":"top","toEnd":"arrow","color":"4"},
+		{"id":"54c6ec91fff140fa","fromNode":"b9cce9486ad0cc46","toNode":"2bf0ff5247f83020","fromSide":"bottom","toSide":"top","toEnd":"arrow","color":"4"}
+	]
+}

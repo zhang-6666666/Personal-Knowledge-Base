@@ -1,0 +1,23 @@
+{
+	"nodes":[
+		{"id":"960363318fc9e1d9","x":-255,"y":0,"width":510,"height":120,"color":"4","type":"text","text":"## 现代控制理论\n\n[[学科知识地图.canvas|返回学科知识地图]]"},
+		{"id":"203bbe698e001822","x":-245,"y":210,"width":490,"height":120,"color":"4","type":"text","text":"### 状态空间模型\n\n从状态方程 $\\dot x=f(x,u)$ 描述运动。"},
+		{"id":"828ba4be353023ea","x":-690,"y":450,"width":420,"height":145,"color":"5","type":"text","text":"### 能控性与能观性\n\n输入能否驱动状态？输出能否还原状态？"},
+		{"id":"c3992201247a03dc","x":-690,"y":710,"width":420,"height":140,"color":"5","type":"text","text":"**结构分析**\n\n线性定常系统可以通过能控矩阵与能观矩阵的秩判断。"},
+		{"id":"cad20bff2c38d15a","x":-210,"y":450,"width":420,"height":145,"color":"4","type":"text","text":"### 稳定性分析\n\n偏离平衡点后，轨迹会留在附近吗？会回去吗？"},
+		{"id":"86fd81421115f803","x":-210,"y":710,"width":420,"height":140,"color":"4","type":"text","text":"**[[非线性系统稳定性.canvas|非线性系统稳定性 →]]**\n\n线性化、李雅普诺夫方法与不变性。"},
+		{"id":"1e2ff4acea9b4c8e","x":270,"y":450,"width":420,"height":145,"color":"5","type":"text","text":"### 反馈设计\n\n如何选择控制律以改变闭环行为？"},
+		{"id":"47394a218111229a","x":270,"y":710,"width":420,"height":140,"color":"5","type":"text","text":"**闭环验证**\n\n把反馈律代回状态方程，检查新的平衡点及其稳定性。"},
+		{"id":"3e0a6f1e3e746504","x":-255,"y":960,"width":510,"height":135,"color":"4","type":"text","text":"**从判据到结论**\n\n[[平衡点与稳定性]]　·　[[线性化判稳的边界]]\n\n[[李雅普诺夫直接法]]　·　[[LaSalle 不变性原理]]"}
+	],
+	"edges":[
+		{"id":"2decb0c18af6dc13","fromNode":"960363318fc9e1d9","toNode":"203bbe698e001822","fromSide":"bottom","toSide":"top","toEnd":"arrow","color":"4","label":"建模"},
+		{"id":"e358632e3483d6b8","fromNode":"203bbe698e001822","toNode":"828ba4be353023ea","fromSide":"bottom","toSide":"top","toEnd":"arrow","color":"5","label":"结构"},
+		{"id":"de8a0f0dbd3a7ebe","fromNode":"828ba4be353023ea","toNode":"c3992201247a03dc","fromSide":"bottom","toSide":"top","toEnd":"arrow","color":"5","label":"线性模型"},
+		{"id":"a8629c31fe3a7456","fromNode":"203bbe698e001822","toNode":"cad20bff2c38d15a","fromSide":"bottom","toSide":"top","toEnd":"arrow","color":"4","label":"分析"},
+		{"id":"098f0fe80fe9dfb8","fromNode":"cad20bff2c38d15a","toNode":"86fd81421115f803","fromSide":"bottom","toSide":"top","toEnd":"arrow","color":"4","label":"非线性系统"},
+		{"id":"734e9367e00bc56d","fromNode":"203bbe698e001822","toNode":"1e2ff4acea9b4c8e","fromSide":"bottom","toSide":"top","toEnd":"arrow","color":"5","label":"设计"},
+		{"id":"77dea72d40345418","fromNode":"1e2ff4acea9b4c8e","toNode":"47394a218111229a","fromSide":"bottom","toSide":"top","toEnd":"arrow","color":"5","label":"代回模型"},
+		{"id":"b2d7e3ac28ae126b","fromNode":"86fd81421115f803","toNode":"3e0a6f1e3e746504","fromSide":"bottom","toSide":"top","toEnd":"arrow","color":"4","label":"方法与条件"}
+	]
+}

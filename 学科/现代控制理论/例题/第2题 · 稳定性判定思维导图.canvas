@@ -1,0 +1,19 @@
+{
+	"nodes":[
+		{"id":"e2a8caf0b28f7cf8","type":"file","file":"学科/现代控制理论/例题/Exercise-2 第2题 · 非线性系统稳定性.md","subpath":"#题目 · 判断系统的稳定性","x":0,"y":200,"width":360,"height":220,"color":"6"},
+		{"id":"9b638c36381bf63c","type":"text","text":"**01 · 找平衡点**\n\n令 $\\dot x_1=\\dot x_2=0$，得 $x_2=0$。\n\n再由 $-x_1^3=0$ 得 $x_1=0$。","x":500,"y":0,"width":340,"height":160,"color":"5"},
+		{"id":"ab649ea17a23391d","type":"text","text":"**选法 · 直接构造能量**\n\n$x_1$ 是位移，$x_2$ 是速度。\n\n用[[李雅普诺夫直接法#二阶系统的能量法|势能加动能]]，省去线性化。","x":920,"y":0,"width":400,"height":160,"color":"5"},
+		{"id":"7ab784f0a43a459c","type":"text","text":"**02 · 构造能量函数**\n\n恢复力取负积分，再加动能。\n\n$$V=\\tfrac14 x_1^4+\\tfrac12 x_2^2$$","x":500,"y":230,"width":340,"height":160,"color":"5"},
+		{"id":"b52a7b75eb8a86a2","type":"text","text":"**03 · 求导消去交叉项**\n\n$\\dot V=x_1^3x_2+x_2(-x_1^3-x_2)$\n\n$=-x_2^2\\le0$。$V$ 正定，故原点稳定。","x":920,"y":230,"width":400,"height":160,"color":"5"},
+		{"id":"5b2e9927a7320dbb","type":"text","text":"**04 · 查最大不变集**\n\n$\\dot V=0$ 时，$x_2=0$。\n\n若 $x_2\\equiv0$，则 $\\dot x_2=-x_1^3=0$。","x":500,"y":460,"width":340,"height":160,"color":"4"},
+		{"id":"5b299e7d537c551e","type":"text","text":"**LaSalle · 原点全局渐近稳定**\n\n$V$ 径向无界且不增，轨迹有界。\n\n只有原点能始终留在零导数集内。","x":920,"y":460,"width":400,"height":160,"color":"4"}
+	],
+	"edges":[
+		{"id":"6458f518005ae67d","fromNode":"e2a8caf0b28f7cf8","fromSide":"right","toNode":"9b638c36381bf63c","toSide":"left","color":"5"},
+		{"id":"01a7aa85a141a2b4","fromNode":"9b638c36381bf63c","fromSide":"right","toNode":"ab649ea17a23391d","toSide":"left","color":"5"},
+		{"id":"bef3cd941a0e2b5e","fromNode":"e2a8caf0b28f7cf8","fromSide":"right","toNode":"7ab784f0a43a459c","toSide":"left","color":"5"},
+		{"id":"9e7f00c92a301545","fromNode":"7ab784f0a43a459c","fromSide":"right","toNode":"b52a7b75eb8a86a2","toSide":"left","color":"5"},
+		{"id":"80d94e269e998c3c","fromNode":"e2a8caf0b28f7cf8","fromSide":"right","toNode":"5b2e9927a7320dbb","toSide":"left","color":"4"},
+		{"id":"35feb04e2b472b8f","fromNode":"5b2e9927a7320dbb","fromSide":"right","toNode":"5b299e7d537c551e","toSide":"left","color":"4"}
+	]
+}

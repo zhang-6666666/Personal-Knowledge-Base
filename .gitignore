@@ -1,0 +1,26 @@
+# Obsidian profiles and device-local state
+/.obsidian/
+/.obsidian-*/
+/.trash/
+/.obsidian-git-log
+conflict-files-obsidian-git.md
+
+# Local tools and recovery copies
+/.agents/
+/.codex/
+/.备份/
+/tmp/
+
+# Local credentials and editor artifacts
+.env
+.env.*
+*.key
+*.pem
+*.p12
+*.pfx
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+*.swp
+*.md.tmp.*

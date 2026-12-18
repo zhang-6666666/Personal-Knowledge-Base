@@ -1,0 +1,16 @@
+{
+	"nodes":[
+		{"id":"b9f100cb011fa81b","type":"group","x":0,"y":0,"width":1340,"height":520,"color":"5","label":"01  求解  ·  从特征多项式到特征空间"},
+		{"id":"138d896344ceeb7d","type":"group","x":0,"y":640,"width":1340,"height":520,"color":"6","label":"02  换基  ·  对角化与反例"},
+		{"id":"8a024fab5c14c311","type":"file","file":"学科/矩阵理论/知识点/特征值.md","x":40,"y":40,"width":530,"height":440},
+		{"id":"b68bf32a1a6d179e","type":"file","file":"学科/矩阵理论/知识点/特征向量.md","x":770,"y":40,"width":530,"height":440},
+		{"id":"d1838dc0c093231b","type":"file","file":"学科/矩阵理论/知识点/矩阵对角化.md","x":770,"y":680,"width":530,"height":440},
+		{"id":"67b3b0b99bf3528e","type":"file","file":"学科/矩阵理论/知识点/Jordan 标准型.md","x":40,"y":680,"width":530,"height":440},
+		{"type":"text","id":"ba5b7e0f3fb62ed9","text":"## 特征值与矩阵标准型\n\n[[矩阵理论.canvas|返回矩阵理论]]　·　[[矩阵复习.base|四步复习]]","x":370,"y":-245,"width":600,"height":125,"color":"5"}
+	],
+	"edges":[
+		{"id":"26011f56a55b7efe","fromNode":"8a024fab5c14c311","fromSide":"right","toNode":"b68bf32a1a6d179e","toSide":"left","label":"代入特征值求解"},
+		{"id":"ed472112445cdfb2","fromNode":"b68bf32a1a6d179e","fromSide":"bottom","toNode":"d1838dc0c093231b","toSide":"top","label":"凑齐一组基"},
+		{"id":"e0caf9d64de4317c","fromNode":"d1838dc0c093231b","fromSide":"left","toNode":"67b3b0b99bf3528e","toSide":"right","label":"若找不齐一组基"}
+	]
+}

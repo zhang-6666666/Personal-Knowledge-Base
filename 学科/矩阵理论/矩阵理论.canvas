@@ -1,0 +1,16 @@
+{
+	"nodes":[
+		{"type":"text","id":"b376070cfbf1ca8b","text":"## 矩阵理论\n\n[[学科知识地图.canvas|返回学科知识地图]]","x":-250,"y":0,"width":500,"height":120,"color":"5"},
+		{"type":"text","id":"9bbaf6ef3d690126","text":"### [[从特征值到 Jordan 标准型.canvas|特征值与矩阵标准型 →]]\n\n在什么条件下，能把线性变换分解为各个坐标方向上的独立伸缩？","x":-290,"y":220,"width":580,"height":145,"color":"5"},
+		{"type":"text","id":"37aabc29826fd3a6","text":"**谱与特征空间**\n\n先由特征方程求根，再求每个根对应的非零向量。\n\n[[特征值]]　·　[[特征向量]]","x":-505,"y":490,"width":445,"height":175,"color":"5"},
+		{"type":"text","id":"d99cd43c7ed3f8f5","text":"**相似变换与标准型**\n\n能否找到一组由特征向量组成的基？\n\n[[矩阵对角化]]　·　[[Jordan 标准型]]","x":60,"y":490,"width":445,"height":175,"color":"4"},
+		{"type":"text","id":"ef9db296af45ac45","text":"**复习与应用**\n\n[[矩阵复习.base|按顺序复习四个知识点]]　·　[[线性化判稳的边界|看特征值在控制中的应用]]","x":-295,"y":780,"width":590,"height":120,"color":"4"}
+	],
+	"edges":[
+		{"id":"524b4bd7d1a99b98","fromNode":"b376070cfbf1ca8b","toNode":"9bbaf6ef3d690126","fromSide":"bottom","toSide":"top","toEnd":"arrow","color":"5","label":"进入章节"},
+		{"id":"63d501553dc9b7bc","fromNode":"9bbaf6ef3d690126","toNode":"37aabc29826fd3a6","fromSide":"bottom","toSide":"top","toEnd":"arrow","color":"5","label":"求解"},
+		{"id":"add33a2dceeadb00","fromNode":"9bbaf6ef3d690126","toNode":"d99cd43c7ed3f8f5","fromSide":"bottom","toSide":"top","toEnd":"arrow","color":"4","label":"换基"},
+		{"id":"3d14aebd44c1a1a5","fromNode":"37aabc29826fd3a6","toNode":"ef9db296af45ac45","fromSide":"bottom","toSide":"top","toEnd":"arrow","color":"5","label":"判读谱"},
+		{"id":"1771bfd178f4f564","fromNode":"d99cd43c7ed3f8f5","toNode":"ef9db296af45ac45","fromSide":"bottom","toSide":"top","toEnd":"arrow","color":"4","label":"理解重根"}
+	]
+}
