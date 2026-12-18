@@ -1,0 +1,19 @@
+{
+	"nodes":[
+		{"id":"39ac32c0192ba212","type":"file","file":"学科/现代控制理论/例题/Exercise-2 第1题 · 能控分解、能观分解与传递函数.md","subpath":"#题目 · 线性定常系统","x":0,"y":175,"width":430,"height":355,"color":"4"},
+		{"id":"dea125bb8d3ce95d","type":"text","text":"**(a) [[能控性与能控分解|能控分解]]**\n\n$$Q_c=\\begin{bmatrix}1&-1&1\\\\0&0&0\\\\1&2&4\\end{bmatrix}$$\n\n第 2 行全零，秩为 2。","x":560,"y":0,"width":350,"height":200,"color":"5"},
+		{"id":"f41da2f32e94effb","type":"text","text":"**能控 $(x_1,x_3)$，不能控 $x_2$**\n\n$\\dot x_2=-x_2$，不受 $u$ 驱动。\n\n$\\dot x_1=-x_1+x_2+u$，须保留耦合项。\n\n$\\dot x_3=2x_3+u$。","x":1010,"y":0,"width":410,"height":200,"color":"5"},
+		{"id":"3a680d1bf7f65516","type":"text","text":"**(b) [[能观性与能观分解|能观分解]]**\n\n$$Q_o=\\begin{bmatrix}0&1&1\\\\0&-1&2\\\\0&1&4\\end{bmatrix}$$\n\n第 1 列全零，秩为 2。","x":560,"y":250,"width":350,"height":200,"color":"6"},
+		{"id":"3859c433e5dd177b","type":"text","text":"**能观 $(x_2,x_3)$，不能观 $x_1$**\n\n$y=x_2+x_3$，$\\ker Q_o=\\operatorname{span}\\{e_1\\}$。\n\n改变 $x_1(0)$ 不会改变 $x_2,x_3$ 的轨迹，因而不影响输出。","x":1010,"y":250,"width":410,"height":200,"color":"6"},
+		{"id":"617dbac735ca0f65","type":"text","text":"**(c) [[传递函数]]**\n\n令 $x(0)=0$，则 $X_2(s)=0$。\n\n$(s-2)X_3(s)=U(s)$\n\n$Y(s)=X_3(s)$","x":560,"y":500,"width":350,"height":200,"color":"4"},
+		{"id":"4c39c8d8c7f51ad7","type":"text","text":"**仅 $x_3$ 同时能控且能观**\n\n$$G(s)=\\frac{1}{s-2}$$\n\n[[Exercise-2 第1题 · 能控分解、能观分解与传递函数#考试推荐写法|英文答卷]]　·　[[能控性、能观性与传递函数.canvas|章节白板]]","x":1010,"y":500,"width":410,"height":200,"color":"4"}
+	],
+	"edges":[
+		{"id":"65aa44f44c57efb4","fromNode":"39ac32c0192ba212","fromSide":"right","toNode":"dea125bb8d3ce95d","toSide":"left","color":"5"},
+		{"id":"9da06ef3fc9deb45","fromNode":"dea125bb8d3ce95d","fromSide":"right","toNode":"f41da2f32e94effb","toSide":"left","color":"5"},
+		{"id":"6b95985cde08618b","fromNode":"39ac32c0192ba212","fromSide":"right","toNode":"3a680d1bf7f65516","toSide":"left","color":"6"},
+		{"id":"7b846346a22f8738","fromNode":"3a680d1bf7f65516","fromSide":"right","toNode":"3859c433e5dd177b","toSide":"left","color":"6"},
+		{"id":"6507988f56469767","fromNode":"39ac32c0192ba212","fromSide":"right","toNode":"617dbac735ca0f65","toSide":"left","color":"4"},
+		{"id":"94f6910dffb7ca1b","fromNode":"617dbac735ca0f65","fromSide":"right","toNode":"4c39c8d8c7f51ad7","toSide":"left","color":"4"}
+	]
+}
