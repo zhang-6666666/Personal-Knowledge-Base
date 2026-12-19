@@ -30,7 +30,7 @@ $$
 
 ## 逐步计算
 
-两问都从原系统出发。令 $x=Tz$，则 $\bar A=T^{-1}AT,\ \bar B=T^{-1}B,\ \bar C=CT$。下文 $e_i$ 表示单位矩阵的第 $i$ 列。
+两问都从原系统出发。令 $x=Pz$，则 $\bar A=P^{-1}AP,\ \bar B=P^{-1}B,\ \bar C=CP$。下文 $e_i$ 表示单位矩阵的第 $i$ 列。
 
 ### (a) 能控分解
 
@@ -42,20 +42,20 @@ $$
 
 $\operatorname{rank}Q_c=2$，$\operatorname{Im}Q_c=\operatorname{span}\{B,AB\}$。
 
-主元在第 1、2 列，回到**原矩阵**取 $B,AB$。两列的第二分量都为零，补 $e_2$ 后 $\det T_c=-3$。
+主元在第 1、2 列，回到**原矩阵**取 $B,AB$。两列的第二分量都为零，补 $e_2$ 后 $\det P_c=-3$。
 
 $$
-T_c=[B\ AB\ e_2]=\begin{bmatrix}1&-1&0\\0&0&1\\1&2&0\end{bmatrix},\quad
-T_c^{-1}=\frac13\begin{bmatrix}2&0&1\\-1&0&1\\0&3&0\end{bmatrix}.
+P_c=[B\ AB\ e_2]=\begin{bmatrix}1&-1&0\\0&0&1\\1&2&0\end{bmatrix},\quad
+P_c^{-1}=\frac13\begin{bmatrix}2&0&1\\-1&0&1\\0&3&0\end{bmatrix}.
 $$
 
 $$
-T_c^{-1}AT_c=\begin{bmatrix}0&2&2/3\\1&1&-1/3\\0&0&-1\end{bmatrix},
-\quad T_c^{-1}B=\begin{bmatrix}1\\0\\0\end{bmatrix},
-\quad CT_c=[1\ 2\ 1].
+P_c^{-1}AP_c=\begin{bmatrix}0&2&2/3\\1&1&-1/3\\0&0&-1\end{bmatrix},
+\quad P_c^{-1}B=\begin{bmatrix}1\\0\\0\end{bmatrix},
+\quad CP_c=[1\ 2\ 1].
 $$
 
-令 $z=T_c^{-1}x$，前两维记作 $z_c$，最后一维记作 $z_{\bar c}$。
+令 $z=P_c^{-1}x$，前两维记作 $z_c$，最后一维记作 $z_{\bar c}$。
 
 $$
 \begin{aligned}
@@ -77,20 +77,20 @@ Q_o=\begin{bmatrix}C\\CA\\CA^2\end{bmatrix}
 \sim\begin{bmatrix}0&1&1\\0&0&3\\0&0&0\end{bmatrix}.
 $$
 
-$\operatorname{rank}Q_o=2$。解 $Q_ov=0$ 得 $3v_3=0,\ v_2+v_3=0$，只有 $v_1$ 自由。取 $v_1=1$ 得不能观基 $e_1$，放在最后。前面补 $e_2,e_3$，故 $\det T_o=1$。
+$\operatorname{rank}Q_o=2$。解 $Q_ov=0$ 得 $3v_3=0,\ v_2+v_3=0$，只有 $v_1$ 自由。取 $v_1=1$ 得不能观基 $e_1$，放在最后。前面补 $e_2,e_3$，故 $\det P_o=1$。
 
 $$
-T_o=[e_2\ e_3\ e_1]=\begin{bmatrix}0&0&1\\1&0&0\\0&1&0\end{bmatrix},
-\qquad T_o^{-1}=T_o^{\mathsf T}.
+P_o=[e_2\ e_3\ e_1]=\begin{bmatrix}0&0&1\\1&0&0\\0&1&0\end{bmatrix},
+\qquad P_o^{-1}=P_o^{\mathsf T}.
 $$
 
 $$
-T_o^{-1}AT_o=\begin{bmatrix}-1&0&0\\0&2&0\\1&0&-1\end{bmatrix},
-\quad T_o^{-1}B=\begin{bmatrix}0\\1\\1\end{bmatrix},
-\quad CT_o=[1\ 1\ 0].
+P_o^{-1}AP_o=\begin{bmatrix}-1&0&0\\0&2&0\\1&0&-1\end{bmatrix},
+\quad P_o^{-1}B=\begin{bmatrix}0\\1\\1\end{bmatrix},
+\quad CP_o=[1\ 1\ 0].
 $$
 
-令 $w=T_o^{-1}x$，前两维记作 $w_o$，最后一维记作 $w_{\bar o}$。
+令 $w=P_o^{-1}x$，则 $w_o=(x_2,x_3)^{\mathsf T}$，$w_{\bar o}=x_1$。第一行写能观子系统及输出，第二行写不能观部分。
 
 $$
 \begin{aligned}
