@@ -1,6 +1,6 @@
 {
 	"nodes":[
-		{"id":"e2a8caf0b28f7cf8","type":"file","file":"学科/现代控制理论/例题/Exercise-2 第2题 · 非线性系统稳定性.md","subpath":"#题目 · 判断系统的稳定性","x":0,"y":200,"width":360,"height":220,"color":"6"},
+		{"id":"e2a8caf0b28f7cf8","type":"file","file":"学科/现代控制理论/Exercise/Exercise-2 第2题 · 非线性系统稳定性.md","subpath":"#题目 · 判断系统的稳定性","x":0,"y":200,"width":360,"height":220,"color":"6"},
 		{"id":"9b638c36381bf63c","type":"text","text":"**01 · 找平衡点**\n\n令 $\\dot x_1=\\dot x_2=0$，得 $x_2=0$。\n\n再由 $-x_1^3=0$ 得 $x_1=0$。","x":500,"y":0,"width":340,"height":160,"color":"5"},
 		{"id":"ab649ea17a23391d","type":"text","text":"**选法 · 直接构造能量**\n\n$x_1$ 是位移，$x_2$ 是速度。\n\n用[[李雅普诺夫直接法#二阶系统的能量法|势能加动能]]，省去线性化。","x":920,"y":0,"width":400,"height":160,"color":"5"},
 		{"id":"7ab784f0a43a459c","type":"text","text":"**02 · 构造能量函数**\n\n恢复力取负积分，再加动能。\n\n$$V=\\tfrac14 x_1^4+\\tfrac12 x_2^2$$","x":500,"y":230,"width":340,"height":160,"color":"5"},
