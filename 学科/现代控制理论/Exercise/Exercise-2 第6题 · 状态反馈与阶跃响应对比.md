@@ -1,38 +1,101 @@
-# Exercise-2 第6题 · 状态反馈与阶跃响应对比
+# 6. State feedback and unit step response（状态反馈与单位阶跃响应）
 
-给定 $\dot x=Ax+Bu,\ y=Cx$，配置闭环极点为 $-2\pm2j$，在零初值下画出反馈前后的单位阶跃响应。
-
-$$
-A=\begin{bmatrix}-2&0\\1&0\end{bmatrix},\quad B=\begin{bmatrix}1\\0\end{bmatrix},\quad C=[0\ 1].
-$$
-
-## 题目分析
-
-[[状态反馈与极点配置|状态反馈]]先验能控性，取 $u=r-Kx$，比较 $\det(sI-A+BK)$ 与目标多项式。反馈前对 $u$ 加单位阶跃，反馈后对 $r$ 加单位阶跃。题目未指定跟踪增益，保留参考输入系数为 1。
-
-## 考试推荐做法
-
-**Answer**
-
-**(a) Pole placement**
+6. A motion system has dynamics represented by（某运动系统的动态方程如下）
 
 $$
-Q_c=[B\ AB]=\begin{bmatrix}1&-2\\0&1\end{bmatrix},\quad \det Q_c=1\ne0.
+\dot x=\begin{bmatrix}-2&0\\1&0\end{bmatrix}x+
+\begin{bmatrix}1\\0\end{bmatrix}u
+\qquad y=\begin{bmatrix}0&1\end{bmatrix}x
 $$
 
-Let $u=r-Kx$, $K=[k_1\ k_2]$. Then
+(a) Determine the state feedback to place the closed-loop poles at $-2\pm j2$.（求状态反馈控制律，使闭环极点位于 $-2\pm j2$。）
+
+(b) Plot the unit step-response of the system before and after state feedback.（画出系统在状态反馈前后的单位阶跃响应曲线。）
+
+## Answer（解答）
+
+### (a) State feedback（[[状态反馈与极点配置|状态反馈极点配置]]）
+
+**1. Check controllability.（判断能控性）**
 
 $$
-A-BK=\begin{bmatrix}-2-k_1&-k_2\\1&0\end{bmatrix},
-\quad \det(sI-A+BK)=s^2+(2+k_1)s+k_2.
+Q_c=[B\ AB]=\begin{bmatrix}1&-2\\0&1\end{bmatrix},\quad
+\det Q_c=1\ne0.
 $$
 
-The desired polynomial is $(s+2)^2+2^2=s^2+4s+8$.
-Hence $2+k_1=4,\ k_2=8$, giving $\boxed{K=[2\ 8]}$ and $u=r-2x_1-8x_2$.
+$\operatorname{rank}Q_c=2$, so the system is completely controllable.（系统完全能控。）
 
-**(b) Unit step responses**
+**2. Set the feedback gain.（设反馈增益矩阵）**
 
-Since $y=x_2$ and $\dot y=x_1$, the equations are $\ddot y+2\dot y=u$ before feedback and $\ddot y+4\dot y+8y=r$ after feedback.
+$$
+K=[k_1\quad k_2],\qquad u=v-Kx.
+$$
+
+**3. Write the desired characteristic polynomial.（写出期望特征多项式）**
+
+$$
+\lambda_{1,2}=-2\pm2j
+\quad\Rightarrow\quad f^*(\lambda)=(\lambda+2)^2+4=\lambda^2+4\lambda+8.
+$$
+
+**4. Find the closed-loop characteristic polynomial.（求闭环特征多项式）**
+
+$$
+A_f=A-BK=\begin{bmatrix}-2-k_1&-k_2\\1&0\end{bmatrix}
+$$
+
+$$
+f(\lambda)=\det(\lambda I-A_f)
+=\begin{vmatrix}\lambda+2+k_1&k_2\\-1&\lambda\end{vmatrix}
+=\lambda^2+(2+k_1)\lambda+k_2.
+$$
+
+**5. Equate coefficients to find $K$.（对比系数求 $K$）**
+
+$$
+f(\lambda)=f^*(\lambda)
+\Rightarrow
+\begin{cases}2+k_1=4\\k_2=8\end{cases}
+\Rightarrow\boxed{K=[2\quad 8]}.
+$$
+
+**6. Write the control law.（写出反馈控制律）**
+
+$$
+\boxed{u=v-2x_1-8x_2}
+$$
+
+Check the poles.（验算闭环极点。）
+
+$$
+A_f=\begin{bmatrix}-4&-8\\1&0\end{bmatrix},\quad
+\det(\lambda I-A_f)=(\lambda+2)^2+4=0
+\Rightarrow\lambda_{1,2}=-2\pm 2j.
+$$
+
+### (b) Unit step responses（单位阶跃响应）
+
+**1. Derive the output equations.（列出输出方程）**
+
+Since $y=x_2$ and $\dot y=x_1$, we obtain（由 $y=x_2$ 和 $\dot y=x_1$ 得）
+
+$$
+\begin{aligned}
+\text{Before feedback}\quad &\ddot y+2\dot y=u,\\
+\text{After feedback}\quad &\ddot y+4\dot y+8y=v.
+\end{aligned}
+$$
+
+**2. Find the zero-state responses.（求零状态响应）**
+
+Apply a unit step to $u$ before feedback and to $v$ after feedback, with $x(0)=0$.（取零初值，反馈前对 $u$、反馈后对 $v$ 施加单位阶跃。）
+
+$$
+Y_0(s)=\frac{U(s)}{s^2+2s},\qquad
+Y_K(s)=\frac{V(s)}{s^2+4s+8},\qquad U(s)=V(s)=\frac1s.
+$$
+
+Take the inverse Laplace transforms.（作拉普拉斯反变换。）
 
 $$
 \begin{aligned}
@@ -43,7 +106,9 @@ y_K(t)&=\frac18[1-e^{-2t}(\cos 2t+\sin 2t)].
 \end{aligned}
 $$
 
-**Before feedback**　输出持续上升，渐近线为 $y=t/2-1/4$。
+**3. Before feedback（反馈前）**
+
+The response starts at the origin with zero slope and approaches the line $y=t/2-1/4$.（曲线从原点水平起步，沿渐近线 $y=t/2-1/4$ 无限上升。）
 
 
 ~~~mermaid
@@ -53,7 +118,13 @@ xychart-beta
     line [0.0000, 0.0266, 0.0920, 0.1808, 0.2838, 0.3955, 0.5124, 0.6325, 0.7546, 0.8778, 1.0017, 1.1260, 1.2506, 1.3754, 1.5002, 1.6251, 1.7501]
 ~~~
 
-**After feedback**　峰值在 $t=\pi/2$，约为 $0.1304$，终值为 $1/8$。
+**4. After feedback（反馈后）**
+
+The response starts at the origin with zero slope, peaks at $t=\pi/2$ s and settles at $1/8$.（曲线从原点水平起步，在 $\pi/2$ 秒达到峰值，最终趋于 $1/8$。）
+
+$$
+\dot y_K(t)=\tfrac12e^{-2t}\sin 2t,\quad y_K(\pi/2)=\frac{1+e^{-\pi}}8\approx0.1304.
+$$
 
 
 ~~~mermaid
@@ -62,7 +133,3 @@ xychart-beta
     y-axis "y(t)" 0 --> 0.15
     line [0.0000, 0.0221, 0.0615, 0.0952, 0.1167, 0.1271, 0.1303, 0.1299, 0.1282, 0.1267, 0.1256, 0.1250, 0.1248, 0.1248, 0.1248, 0.1249, 0.1250]
 ~~~
-
-
-
-**验算**　闭环矩阵的迹为 $-4$，行列式为 $8$。若另加前置增益 8，终值才会变为 1。
