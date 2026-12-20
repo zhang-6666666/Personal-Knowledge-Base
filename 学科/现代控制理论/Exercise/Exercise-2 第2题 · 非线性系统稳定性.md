@@ -1,88 +1,73 @@
----
-title: Exercise-2 第2题 · 非线性系统稳定性
-aliases:
-  - 李雅普诺夫直接法与 LaSalle 不变性原理
-tags:
-  - 现代控制理论
-  - 例题
-  - 稳定性
-step: 判稳
-question: 为什么速度为零时，系统仍可能离开当前状态？
----
-# Exercise-2 第2题 · 非线性系统稳定性
+# 题目
 
-## 题目 · 判断系统的稳定性
+2\. For the system described by<br>
+<span style="color:var(--text-muted, #858b96);font-size:0.92em">（对于下列系统，）</span>
 
 $$
 \begin{cases}
 \dot x_1=x_2,\\
-\dot x_2=-x_1^3-x_2.
+\dot x_2=-x_1^3-x_2
 \end{cases}
 $$
 
-## 考试推荐写法
+try to determine the stability of the system.<br>
+<span style="color:var(--text-muted, #858b96);font-size:0.92em">（试判断其稳定性。）</span>
 
-**Answer**
+# 考试步骤
 
-**Equilibrium**
+**Answer**<br>
+<span style="color:var(--text-muted, #858b96);font-size:0.92em">（解答）</span>
+
+**1. Find the equilibrium.**<br>
+<span style="color:var(--text-muted, #858b96);font-size:0.92em">（求平衡点。）</span>
 
 $$
 \dot x_1=\dot x_2=0
-\ \Rightarrow\ x_2=0,\quad x_1^3=0
-\ \Rightarrow\ x_e=(0,0)^{\mathsf T}.
+\ \Longrightarrow\ x_2=0,\quad -x_1^3-x_2=0
+\ \Longrightarrow\ \boxed{x_e=(0,0)^T}.
 $$
 
-**Lyapunov function**
+**2. Choose a Lyapunov function.**<br>
+<span style="color:var(--text-muted, #858b96);font-size:0.92em">（选取李雅普诺夫函数。）</span>
 
 $$
-V(x)=\int_0^{x_1}s^3\,\mathrm ds+\tfrac12x_2^2
-=\tfrac14x_1^4+\tfrac12x_2^2.
+V(x)=\int_0^{x_1}\xi^3\,\mathrm d\xi+\frac12x_2^2
+=\frac14x_1^4+\frac12x_2^2.
 $$
 
-$V$ is positive definite and radially unbounded.
+Since $V(0)=0$, $V(x)>0$ for $x\ne0$ and $V(x)\to\infty$ as $\lVert x\rVert\to\infty$, $V$ is positive definite and radially unbounded.<br>
+<span style="color:var(--text-muted, #858b96);font-size:0.92em">（该函数在原点为零，在其余各点为正，且随状态范数趋于无穷而趋于无穷，因此正定且径向无界。）</span>
+
+**3. Differentiate along system trajectories.**<br>
+<span style="color:var(--text-muted, #858b96);font-size:0.92em">（沿系统轨迹求导。）</span>
 
 $$
 \begin{aligned}
-\dot V &=x_1^3\dot x_1+x_2\dot x_2\\
-&=x_1^3x_2+x_2(-x_1^3-x_2)=-x_2^2\le 0.
+\dot V&=x_1^3\dot x_1+x_2\dot x_2\\
+&=x_1^3x_2+x_2(-x_1^3-x_2)\\
+&=-x_2^2\le 0.
 \end{aligned}
 $$
 
-Thus the origin is stable and all trajectories are bounded.
+The origin is stable and all trajectories are bounded.<br>
+<span style="color:var(--text-muted, #858b96);font-size:0.92em">（原点稳定，所有轨迹均有界。）</span>
 
-**LaSalle’s invariance principle**
+**4. Apply LaSalle’s invariance principle.**<br>
+<span style="color:var(--text-muted, #858b96);font-size:0.92em">（应用 LaSalle 不变性原理。）</span>
 
 $$
-E=\{x:\dot V=0\}=\{x:x_2=0\}.
+E=\{x:\dot V(x)=0\}=\{x:x_2=0\}.
 $$
 
-For a trajectory to remain in $E$,
+A trajectory that stays in $E$ must satisfy<br>
+<span style="color:var(--text-muted, #858b96);font-size:0.92em">（若轨迹始终留在集合 E 内，则必须满足）</span>
 
 $$
 x_2(t)\equiv 0
-\ \Rightarrow\ \dot x_2=-x_1^3=0
-\ \Rightarrow\ x_1=0.
+\ \Longrightarrow\ \dot x_2(t)\equiv 0
+\ \Longrightarrow\ -x_1^3(t)=0
+\ \Longrightarrow\ x_1(t)\equiv 0.
 $$
 
-The largest invariant subset of $E$ is $\{0\}$. By LaSalle’s invariance principle, the origin is **globally asymptotically stable**.
-
-> [!tip] 考前速记
-> 1. [[李雅普诺夫直接法#二阶系统的能量法|能量法]]：对 $x_1^3$ 积分，再加 $\tfrac12x_2^2$。检查 $V$ 是否[[正定性与径向无界性|正定且径向无界]]。
-> 2. [[LaSalle 不变性原理]]：$\dot V=0$ 只说明此刻 $x_2=0$。要一直保持 $x_2=0$，还须 $\dot x_2=0$。代回原方程，确认[[最大不变集]]只有[[平衡点与稳定性|原点]]。
-
-## 考后复盘
-
-> [!question]- 为什么速度为零时，系统仍可能离开当前状态？
-> 在 $(1,0)$ 处，速度 $x_2=0$，但加速度 $\dot x_2=-1$。瞬时静止不能保证一直静止。
-
-> [!note]- 若题目要求线性化，怎样直接写出矩阵？
-> 本题在原点展开，直接保留一次项，得 $\dot x_1=x_2$、$\dot x_2=-x_2$。按 $x_1,x_2$ 的顺序读出系数即可。
->
-> $$
-> A=\begin{pmatrix}0&1\\0&-1\end{pmatrix},
-> \qquad \det(\lambda I-A)=\lambda(\lambda+1).
-> $$
->
-> 上三角矩阵的[[特征值]]可从对角线直接读出，为 $0,-1$。存在零根，间接法无法判稳。沿 $x_2=0$，线性模型给出 $\dot x_2=0$，原系统却有 $\dot x_2=-x_1^3$。详见[[线性化判稳的边界]]。
-
-[[第2题 · 稳定性判定思维导图.canvas|打开解题思维导图]]　·　[[非线性系统稳定性.canvas|非线性系统稳定性]]　·　[[学科知识地图.canvas|学科知识地图]]
+The largest invariant subset of $E$ is $\{0\}$. Hence the origin is **globally asymptotically stable**.<br>
+<span style="color:var(--text-muted, #858b96);font-size:0.92em">（集合 E 中的最大不变集只有原点，故原点全局渐近稳定。）</span>

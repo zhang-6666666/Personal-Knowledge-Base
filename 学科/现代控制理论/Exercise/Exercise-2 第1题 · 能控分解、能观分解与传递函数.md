@@ -1,93 +1,143 @@
----
-title: Exercise-2 第1题 · 能控分解、能观分解与传递函数
-tags: [现代控制理论, 例题, 线性系统理论]
-step: 结构分解
-question: 为什么系统有三个状态，传递函数却只有一阶？
----
-# Exercise-2 第1题 · 能控分解、能观分解与传递函数
+# 题目
 
-## 题目 · 线性定常系统
+1\. Consider the system<br>
+<span style="color:var(--text-muted, #858b96);font-size:0.92em">（考虑下列系统。）</span>
 
 $$
-\dot x=\begin{bmatrix}
--1&1&0\\0&-1&0\\0&0&2
-\end{bmatrix}x+\begin{bmatrix}1\\0\\1\end{bmatrix}u,
-\qquad y=\begin{bmatrix}0&1&1\end{bmatrix}x.
+\dot x=
+\begin{bmatrix}-1&1&0\\0&-1&0\\0&0&2\end{bmatrix}x+
+\begin{bmatrix}1\\0\\1\end{bmatrix}u
+\qquad y=\begin{bmatrix}0&1&1\end{bmatrix}x,
 $$
 
-(a) 求能控与不能控子系统。
+(a) Find the controllable subsystem and the uncontrollable subsystem.<br>
+<span style="color:var(--text-muted, #858b96);font-size:0.92em">（求能控子系统和不能控子系统。）</span>
 
-(b) 求能观与不能观子系统。
+(b) Find the observable subsystem and the unobservable subsystem.<br>
+<span style="color:var(--text-muted, #858b96);font-size:0.92em">（求能观子系统和不能观子系统。）</span>
 
-(c) 求系统传递函数。
+(c) Determine the transfer function of the system.<br>
+<span style="color:var(--text-muted, #858b96);font-size:0.92em">（求系统的传递函数。）</span>
 
-## 逐步计算
+# 考试步骤
 
-**Answer**
+**Answer**<br>
+<span style="color:var(--text-muted, #858b96);font-size:0.92em">（解答）</span>
 
-### (a) Controllability decomposition
+**(a) 1. Find the controllable subspace.**<br>
+<span style="color:var(--text-muted, #858b96);font-size:0.92em">（求能控子空间。）</span>
 
 $$
-Q_c=[B\ AB\ A^2B]=
-\begin{bmatrix}1&-1&1\\0&0&0\\1&2&4\end{bmatrix},
-\quad \operatorname{rank}Q_c=2.
+Q_c=[B\;\;AB\;\;A^2B]
+=\begin{bmatrix}1&-1&1\\0&0&0\\1&2&4\end{bmatrix},
+\qquad \operatorname{rank}Q_c=2.
+$$
+
+The first two columns are independent and span the plane $x_2=0$.<br>
+<span style="color:var(--text-muted, #858b96);font-size:0.92em">（前两列线性无关，张成平面 x₂＝0。）</span>
+
+$$
+\det\begin{bmatrix}1&-1\\1&2\end{bmatrix}=3,\qquad
+\operatorname{Im}Q_c=\operatorname{span}\{e_1,e_3\}.
+$$
+
+**2. Complete the basis with $e_2$ and transform the system.**<br>
+<span style="color:var(--text-muted, #858b96);font-size:0.92em">（用 e₂ 补全基，作坐标变换。）</span>
+
+$$
+P_c=[e_1\;\;e_3\;\;e_2],\qquad P_c^{-1}=P_c^T,\qquad
+z=P_c^Tx=\begin{bmatrix}x_1\\x_3\\x_2\end{bmatrix}.
 $$
 
 $$
-\operatorname{Im}Q_c=\operatorname{span}\{B,AB\}
-=\operatorname{span}\{e_1,e_3\}.
+P_c^TAP_c=\begin{bmatrix}-1&0&1\\0&2&0\\0&0&-1\end{bmatrix},
+\quad P_c^TB=\begin{bmatrix}1\\1\\0\end{bmatrix},
+\quad CP_c=\begin{bmatrix}0&1&1\end{bmatrix}.
 $$
 
-Let $P_c=[e_1\ e_3\ e_2]$, $z=P_c^Tx=(x_1,x_3,x_2)^T$.
+**3. Write the two subsystems.**<br>
+<span style="color:var(--text-muted, #858b96);font-size:0.92em">（写出能控与不能控子系统。）</span>
 
 $$
 \begin{aligned}
-\dot z_c&=\begin{bmatrix}-1&0\\0&2\end{bmatrix}z_c
-+\begin{bmatrix}1\\0\end{bmatrix}z_{\bar c}
+z_c&=(x_1,x_3)^T,\qquad z_{\bar c}=x_2,\\
+\dot z_c&=\begin{bmatrix}-1&0\\0&2\end{bmatrix}z_c+
+\begin{bmatrix}1\\0\end{bmatrix}z_{\bar c}
 +\begin{bmatrix}1\\1\end{bmatrix}u,\\
 \dot z_{\bar c}&=-z_{\bar c},\qquad
-y=[0\ 1]z_c+z_{\bar c}.
+y=\begin{bmatrix}0&1\end{bmatrix}z_c+z_{\bar c}.
 \end{aligned}
 $$
 
-Here $z_c=(x_1,x_3)^T$ is controllable and $z_{\bar c}=x_2$ is uncontrollable.
+The pair $(A_c,B_c)$ has controllability rank two. The input cannot affect $z_{\bar c}$.<br>
+<span style="color:var(--text-muted, #858b96);font-size:0.92em">（能控部分的能控矩阵秩为 2，输入无法影响不能控状态 x₂。）</span>
 
-### (b) Observability decomposition
+**(b) 1. Find the unobservable subspace.**<br>
+<span style="color:var(--text-muted, #858b96);font-size:0.92em">（求不能观子空间。）</span>
 
 $$
 Q_o=\begin{bmatrix}C\\CA\\CA^2\end{bmatrix}
 =\begin{bmatrix}0&1&1\\0&-1&2\\0&1&4\end{bmatrix},
-\quad\operatorname{rank}Q_o=2.
+\qquad\operatorname{rank}Q_o=2.
 $$
 
 $$
-Q_ov=0\Rightarrow v_2=v_3=0
-\Rightarrow\ker Q_o=\operatorname{span}\{e_1\}.
+Q_ov=0\ \Longrightarrow\
+\begin{cases}v_2+v_3=0,\\-v_2+2v_3=0\end{cases}
+\ \Longrightarrow\ v_2=v_3=0,\quad v_1\in\mathbb R.
 $$
 
-Let $P_o=[e_2\ e_3\ e_1]$, $w=P_o^Tx=(x_2,x_3,x_1)^T$.
+$$
+\ker Q_o=\operatorname{span}\{e_1\}.
+$$
+
+**2. Place the unobservable basis vector last.**<br>
+<span style="color:var(--text-muted, #858b96);font-size:0.92em">（用 e₂、e₃ 补基，把不能观方向 e₁ 排在最后。）</span>
+
+$$
+P_o=[e_2\;\;e_3\;\;e_1],\qquad P_o^{-1}=P_o^T,\qquad
+w=P_o^Tx=\begin{bmatrix}x_2\\x_3\\x_1\end{bmatrix}.
+$$
+
+$$
+P_o^TAP_o=\begin{bmatrix}-1&0&0\\0&2&0\\1&0&-1\end{bmatrix},
+\quad P_o^TB=\begin{bmatrix}0\\1\\1\end{bmatrix},
+\quad CP_o=\begin{bmatrix}1&1&0\end{bmatrix}.
+$$
+
+**3. Write the two subsystems.**<br>
+<span style="color:var(--text-muted, #858b96);font-size:0.92em">（写出能观与不能观子系统。）</span>
 
 $$
 \begin{aligned}
+w_o&=(x_2,x_3)^T,\qquad w_{\bar o}=x_1,\\
 \dot w_o&=\begin{bmatrix}-1&0\\0&2\end{bmatrix}w_o
-+\begin{bmatrix}0\\1\end{bmatrix}u,\quad y=[1\ 1]w_o,\\
-\dot w_{\bar o}&=[1\ 0]w_o-w_{\bar o}+u.
++\begin{bmatrix}0\\1\end{bmatrix}u,\qquad
+y=\begin{bmatrix}1&1\end{bmatrix}w_o,\\
+\dot w_{\bar o}&=\begin{bmatrix}1&0\end{bmatrix}w_o-w_{\bar o}+u.
 \end{aligned}
 $$
 
-Here $w_o=(x_2,x_3)^T$ is observable and $w_{\bar o}=x_1$ is unobservable.
+The observable block has observability rank two. The state $w_{\bar o}$ affects neither $w_o$ nor $y$.<br>
+<span style="color:var(--text-muted, #858b96);font-size:0.92em">（能观部分的能观矩阵秩为 2，不能观状态 x₁ 不影响能观状态和输出。）</span>
 
-### (c) Transfer function
-
-For $x(0)=0$, let $(sI-A)W=B$. Then
-
-$$
-(s+1)W_2=0,\quad(s-2)W_3=1.
-$$
+**(c) Find the transfer function with zero initial conditions.**<br>
+<span style="color:var(--text-muted, #858b96);font-size:0.92em">（在零初始条件下求传递函数。）</span>
 
 $$
-G(s)=C(sI-A)^{-1}B=CW=W_2+W_3
-=\boxed{\frac1{s-2}}.
+G(s)=\frac{Y(s)}{U(s)}=C(sI-A)^{-1}B.
 $$
 
-[[第1题 · 能控分解与能观分解思维导图.canvas|解题思维导图]]　·　[[能控性、能观性与传递函数.canvas|章节白板]]　·　[[现代控制理论.canvas|学科总览]]
+$$
+(sI-A)W=B
+\ \Longrightarrow\
+\begin{cases}
+(s+1)W_1-W_2=1,\\
+(s+1)W_2=0,\\
+(s-2)W_3=1.
+\end{cases}
+$$
+
+$$
+G(s)=CW=W_2+W_3=\boxed{\frac{1}{s-2}}.
+$$
