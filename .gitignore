@@ -5,8 +5,20 @@
 /.obsidian-git-log
 conflict-files-obsidian-git.md
 
+# Portable Obsidian skills
+/.agents/*
+!/.agents/skills/
+/.agents/skills/*
+!/.agents/skills/LICENSE
+!/.agents/skills/obsidian-markdown/
+!/.agents/skills/obsidian-bases/
+!/.agents/skills/json-canvas/
+!/.agents/skills/obsidian-cli/
+!/.agents/skills/obsidian-headless/
+!/.agents/skills/defuddle/
+!/.agents/skills/knap/
+
 # Local tools and recovery copies
-/.agents/
 /.codex/
 /.备份/
 /tmp/
