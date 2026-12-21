@@ -1,0 +1,27 @@
+{
+	"nodes":[
+		{"id":"8b668a634ca95361","type":"text","x":-162,"y":-137,"width":324,"height":274,"text":"**第 08 章　·　优化与估计**\n\n## 状态估计与随机控制\n\n测量含有噪声时，如何估计状态并据此进行决策？\n\n[[07 · 最优控制.canvas|‹ 上一章]]　·　**[[现代控制理论 · 知识树.canvas|总览]]**　·　[[09 · 非线性控制.canvas|下一章 ›]]","color":"#AF701C"},
+		{"id":"20864daf4a3354f4","type":"text","x":319,"y":-418,"width":342,"height":128,"text":"### 08.1　随机系统基础\n\n如何描述模型误差与测量误差？","color":"#AF701C"},
+		{"id":"5a6f586c93345e0e","type":"text","x":760,"y":-418,"width":450,"height":128,"text":"- 过程噪声与测量噪声\n- 白噪声与高斯过程\n- 协方差传播"},
+		{"id":"b64cb1a14e8c5579","type":"text","x":319,"y":-246,"width":342,"height":128,"text":"### 08.2　最优估计\n\n怎样用观测数据减小估计误差？","color":"#AF701C"},
+		{"id":"1131388a25b45798","type":"text","x":760,"y":-246,"width":450,"height":128,"text":"- 最小二乘估计\n- 递推最小二乘\n- 最小均方误差估计"},
+		{"id":"bd074a816b3e52d6","type":"text","x":319,"y":-64,"width":342,"height":128,"text":"### 08.3　Kalman 滤波\n\n怎样融合模型预测与新测量？","color":"#AF701C"},
+		{"id":"f8a5b93a2f7e57cf","type":"text","x":760,"y":-74,"width":450,"height":148,"text":"- 状态预测\n- 测量更新\n- Kalman 增益\n- 误差协方差"},
+		{"id":"ba3734a47cdf588e","type":"text","x":319,"y":118,"width":342,"height":128,"text":"### 08.4　非线性估计\n\n系统非线性时如何更新估计？","color":"#AF701C"},
+		{"id":"33ddf9e61c895b52","type":"text","x":760,"y":118,"width":450,"height":128,"text":"- 扩展卡尔曼滤波 EKF\n- 无迹卡尔曼滤波 UKF\n- 粒子滤波 PF"},
+		{"id":"50e6d1de26e85bf5","type":"text","x":319,"y":290,"width":342,"height":128,"text":"### 08.5　随机最优控制\n\n如何把状态估计与最优控制结合？","color":"#AF701C"},
+		{"id":"b3c76ccfc813579e","type":"text","x":760,"y":290,"width":450,"height":128,"text":"- LQG 控制\n- 确定性等价原理\n- 随机系统分离原理"}
+	],
+	"edges":[
+		{"id":"10fa194e575353c4","fromNode":"8b668a634ca95361","fromSide":"right","fromEnd":"none","toNode":"20864daf4a3354f4","toSide":"left","toEnd":"none","color":"#AF701C"},
+		{"id":"81769db705c65aa2","fromNode":"20864daf4a3354f4","fromSide":"right","fromEnd":"none","toNode":"5a6f586c93345e0e","toSide":"left","toEnd":"none","color":"#AF701C"},
+		{"id":"3c291d9a78645a6b","fromNode":"8b668a634ca95361","fromSide":"right","fromEnd":"none","toNode":"b64cb1a14e8c5579","toSide":"left","toEnd":"none","color":"#AF701C"},
+		{"id":"b51a73918c775013","fromNode":"b64cb1a14e8c5579","fromSide":"right","fromEnd":"none","toNode":"1131388a25b45798","toSide":"left","toEnd":"none","color":"#AF701C"},
+		{"id":"f823cb53e6085d0f","fromNode":"8b668a634ca95361","fromSide":"right","fromEnd":"none","toNode":"bd074a816b3e52d6","toSide":"left","toEnd":"none","color":"#AF701C"},
+		{"id":"d6a633146331595d","fromNode":"bd074a816b3e52d6","fromSide":"right","fromEnd":"none","toNode":"f8a5b93a2f7e57cf","toSide":"left","toEnd":"none","color":"#AF701C"},
+		{"id":"f3cb3e520cb15084","fromNode":"8b668a634ca95361","fromSide":"right","fromEnd":"none","toNode":"ba3734a47cdf588e","toSide":"left","toEnd":"none","color":"#AF701C"},
+		{"id":"9755fae2b623532c","fromNode":"ba3734a47cdf588e","fromSide":"right","fromEnd":"none","toNode":"33ddf9e61c895b52","toSide":"left","toEnd":"none","color":"#AF701C"},
+		{"id":"69c59b5b11235c96","fromNode":"8b668a634ca95361","fromSide":"right","fromEnd":"none","toNode":"50e6d1de26e85bf5","toSide":"left","toEnd":"none","color":"#AF701C"},
+		{"id":"834e71cc4dae5275","fromNode":"50e6d1de26e85bf5","fromSide":"right","fromEnd":"none","toNode":"b3c76ccfc813579e","toSide":"left","toEnd":"none","color":"#AF701C"}
+	]
+}

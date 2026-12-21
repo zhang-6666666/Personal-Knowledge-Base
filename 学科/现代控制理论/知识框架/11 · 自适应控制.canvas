@@ -1,0 +1,19 @@
+{
+	"nodes":[
+		{"id":"c28b5bd1c6a553d4","type":"text","x":-162,"y":-137,"width":324,"height":274,"text":"**第 11 章　·　自适应与进阶**\n\n## 自适应控制\n\n对象参数未知或缓慢变化时，控制器如何利用数据进行调整？\n\n[[10 · 鲁棒控制.canvas|‹ 上一章]]　·　**[[现代控制理论 · 知识树.canvas|总览]]**　·　[[12 · 现代控制进阶方向.canvas|下一章 ›]]","color":"#317B90"},
+		{"id":"56ee030ec25257f8","type":"text","x":319,"y":-236,"width":342,"height":128,"text":"### 11.1　系统辨识\n\n怎样从输入输出数据得到模型？","color":"#317B90"},
+		{"id":"cc5516285b5d51f2","type":"text","x":760,"y":-246,"width":450,"height":148,"text":"- 参数模型\n- 最小二乘辨识\n- 预测误差法\n- 子空间辨识"},
+		{"id":"83209746d7c05f52","type":"text","x":319,"y":-54,"width":342,"height":128,"text":"### 11.2　自适应控制结构\n\n在线调整模型参数还是控制参数？","color":"#317B90"},
+		{"id":"2145d7ec5b175894","type":"text","x":760,"y":-54,"width":450,"height":128,"text":"- 模型参考自适应控制 MRAC\n- 自校正控制 STR\n- 直接与间接自适应"},
+		{"id":"1e194d0e9ee45357","type":"text","x":319,"y":118,"width":342,"height":128,"text":"### 11.3　自适应律设计\n\n跟踪误差收敛能否保证参数收敛？","color":"#317B90"},
+		{"id":"9a9e0902d7ca5871","type":"text","x":760,"y":118,"width":450,"height":128,"text":"- 梯度法与 MIT 规则\n- 李雅普诺夫设计法\n- 持续激励与参数收敛"}
+	],
+	"edges":[
+		{"id":"aa67f3d944fc53a8","fromNode":"c28b5bd1c6a553d4","fromSide":"right","fromEnd":"none","toNode":"56ee030ec25257f8","toSide":"left","toEnd":"none","color":"#317B90"},
+		{"id":"72dfcc75562a568c","fromNode":"56ee030ec25257f8","fromSide":"right","fromEnd":"none","toNode":"cc5516285b5d51f2","toSide":"left","toEnd":"none","color":"#317B90"},
+		{"id":"7165216e088c5838","fromNode":"c28b5bd1c6a553d4","fromSide":"right","fromEnd":"none","toNode":"83209746d7c05f52","toSide":"left","toEnd":"none","color":"#317B90"},
+		{"id":"3ecc24352652577d","fromNode":"83209746d7c05f52","fromSide":"right","fromEnd":"none","toNode":"2145d7ec5b175894","toSide":"left","toEnd":"none","color":"#317B90"},
+		{"id":"57a2cf29670d5ccf","fromNode":"c28b5bd1c6a553d4","fromSide":"right","fromEnd":"none","toNode":"1e194d0e9ee45357","toSide":"left","toEnd":"none","color":"#317B90"},
+		{"id":"dd18fdb5c6275b63","fromNode":"1e194d0e9ee45357","fromSide":"right","fromEnd":"none","toNode":"9a9e0902d7ca5871","toSide":"left","toEnd":"none","color":"#317B90"}
+	]
+}

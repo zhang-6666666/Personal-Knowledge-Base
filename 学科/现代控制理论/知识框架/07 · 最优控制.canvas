@@ -1,0 +1,31 @@
+{
+	"nodes":[
+		{"id":"ae27132093035c78","type":"text","x":-162,"y":-137,"width":324,"height":274,"text":"**第 07 章　·　优化与估计**\n\n## 最优控制\n\n在满足系统动力学和约束的前提下，怎样使性能指标最优？\n\n[[06 · 控制系统综合.canvas|‹ 上一章]]　·　**[[现代控制理论 · 知识树.canvas|总览]]**　·　[[08 · 状态估计与随机控制.canvas|下一章 ›]]","color":"#AF701C"},
+		{"id":"165a9490cf9e5b88","type":"text","x":319,"y":-489,"width":342,"height":128,"text":"### 07.1　最优控制问题\n\n要优化什么，又要满足哪些条件？","color":"#AF701C"},
+		{"id":"268342bb2c585a22","type":"text","x":760,"y":-489,"width":450,"height":128,"text":"- 性能指标\n- 状态与控制约束\n- 终端条件"},
+		{"id":"d0506e55b13b5bd2","type":"text","x":319,"y":-327,"width":342,"height":128,"text":"### 07.2　变分法\n\n最优轨迹应满足哪些必要条件？","color":"#AF701C"},
+		{"id":"82bf4f58bf5c5699","type":"text","x":760,"y":-327,"width":450,"height":128,"text":"- 泛函与变分\n- Euler-Lagrange 方程\n- 横截条件"},
+		{"id":"c74da29f200b523a","type":"text","x":319,"y":-165,"width":342,"height":128,"text":"### 07.3　极值原理\n\n怎样联合求解状态与协态？","color":"#AF701C"},
+		{"id":"8a6c75545a3e5fd4","type":"text","x":760,"y":-165,"width":450,"height":128,"text":"- Hamilton 函数\n- 协态方程\n- Pontryagin 极值原理"},
+		{"id":"c95bbad1098f510c","type":"text","x":319,"y":-3,"width":342,"height":128,"text":"### 07.4　动态规划\n\n如何把整体优化拆成阶段决策？","color":"#AF701C"},
+		{"id":"f45f6ff5c5385866","type":"text","x":760,"y":-3,"width":450,"height":128,"text":"- Bellman 最优性原理\n- 值函数\n- HJB 方程"},
+		{"id":"553d724275f05d59","type":"text","x":319,"y":169,"width":342,"height":128,"text":"### 07.5　线性二次型控制\n\n如何权衡状态偏差与控制代价？","color":"#AF701C"},
+		{"id":"3cb0fa236d9e5938","type":"text","x":760,"y":159,"width":450,"height":148,"text":"- 有限时域 LQR\n- 无限时域 LQR\n- Riccati 方程\n- 离散 LQR"},
+		{"id":"2b8d7d2f3397587c","type":"text","x":319,"y":351,"width":342,"height":128,"text":"### 07.6　典型最优控制\n\n目标改变时，控制策略如何变化？","color":"#AF701C"},
+		{"id":"263b751f385d5f72","type":"text","x":760,"y":341,"width":450,"height":148,"text":"- 最短时间控制\n- 最小能量控制\n- 最优跟踪控制\n- Bang-Bang 控制"}
+	],
+	"edges":[
+		{"id":"3868a920c5ce5b1f","fromNode":"ae27132093035c78","fromSide":"right","fromEnd":"none","toNode":"165a9490cf9e5b88","toSide":"left","toEnd":"none","color":"#AF701C"},
+		{"id":"d8442cbf04e45d90","fromNode":"165a9490cf9e5b88","fromSide":"right","fromEnd":"none","toNode":"268342bb2c585a22","toSide":"left","toEnd":"none","color":"#AF701C"},
+		{"id":"1c7c1b7fdd3254ef","fromNode":"ae27132093035c78","fromSide":"right","fromEnd":"none","toNode":"d0506e55b13b5bd2","toSide":"left","toEnd":"none","color":"#AF701C"},
+		{"id":"0990cbf505705f4e","fromNode":"d0506e55b13b5bd2","fromSide":"right","fromEnd":"none","toNode":"82bf4f58bf5c5699","toSide":"left","toEnd":"none","color":"#AF701C"},
+		{"id":"a329ab319b175eb4","fromNode":"ae27132093035c78","fromSide":"right","fromEnd":"none","toNode":"c74da29f200b523a","toSide":"left","toEnd":"none","color":"#AF701C"},
+		{"id":"ec5cd6d842f35e01","fromNode":"c74da29f200b523a","fromSide":"right","fromEnd":"none","toNode":"8a6c75545a3e5fd4","toSide":"left","toEnd":"none","color":"#AF701C"},
+		{"id":"d759358397395c97","fromNode":"ae27132093035c78","fromSide":"right","fromEnd":"none","toNode":"c95bbad1098f510c","toSide":"left","toEnd":"none","color":"#AF701C"},
+		{"id":"14a5417410105688","fromNode":"c95bbad1098f510c","fromSide":"right","fromEnd":"none","toNode":"f45f6ff5c5385866","toSide":"left","toEnd":"none","color":"#AF701C"},
+		{"id":"d05763fc004a504f","fromNode":"ae27132093035c78","fromSide":"right","fromEnd":"none","toNode":"553d724275f05d59","toSide":"left","toEnd":"none","color":"#AF701C"},
+		{"id":"6b6b56152f765bdc","fromNode":"553d724275f05d59","fromSide":"right","fromEnd":"none","toNode":"3cb0fa236d9e5938","toSide":"left","toEnd":"none","color":"#AF701C"},
+		{"id":"40c225ed17a45860","fromNode":"ae27132093035c78","fromSide":"right","fromEnd":"none","toNode":"2b8d7d2f3397587c","toSide":"left","toEnd":"none","color":"#AF701C"},
+		{"id":"e17c1dd3f79755f5","fromNode":"2b8d7d2f3397587c","fromSide":"right","fromEnd":"none","toNode":"263b751f385d5f72","toSide":"left","toEnd":"none","color":"#AF701C"}
+	]
+}

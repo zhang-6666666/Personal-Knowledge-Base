@@ -1,0 +1,27 @@
+{
+	"nodes":[
+		{"id":"6323a6a7054351db","type":"text","x":-162,"y":-137,"width":324,"height":274,"text":"**第 12 章　·　自适应与进阶**\n\n## 现代控制进阶方向\n\n系统存在约束、通信限制或安全边界时，怎样设计控制策略？\n\n[[11 · 自适应控制.canvas|‹ 上一章]]　·　**[[现代控制理论 · 知识树.canvas|总览]]**","color":"#317B90"},
+		{"id":"47895ffe8ee95043","type":"text","x":319,"y":-428,"width":342,"height":128,"text":"### 12.1　模型预测控制 MPC\n\n如何在每个采样时刻重新优化？","color":"#317B90"},
+		{"id":"4b5bbf7ed3685fb4","type":"text","x":760,"y":-438,"width":450,"height":148,"text":"- 预测模型\n- 滚动时域优化\n- 约束处理\n- 递归可行性与稳定性"},
+		{"id":"17a41e770b625909","type":"text","x":319,"y":-236,"width":342,"height":128,"text":"### 12.2　网络化与多智能体控制\n\n多个个体如何依靠局部信息协同？","color":"#317B90"},
+		{"id":"c55353bc01a650d6","type":"text","x":760,"y":-246,"width":450,"height":148,"text":"- 图论与一致性\n- 分布式控制\n- 编队控制\n- 事件触发控制"},
+		{"id":"f99c9e41349453b5","type":"text","x":319,"y":-44,"width":342,"height":128,"text":"### 12.3　复杂动态系统\n\n怎样描述时滞、切换与空间分布？","color":"#317B90"},
+		{"id":"593eb51af00f5bb3","type":"text","x":760,"y":-54,"width":450,"height":148,"text":"- 时滞系统\n- 切换与混杂系统\n- 分布参数系统\n- 欠驱动系统"},
+		{"id":"d3770a75e05c540c","type":"text","x":319,"y":138,"width":342,"height":128,"text":"### 12.4　数据驱动与学习控制\n\n怎样利用历史数据和交互改进控制？","color":"#317B90"},
+		{"id":"4b0eef540206580d","type":"text","x":760,"y":138,"width":450,"height":128,"text":"- 迭代学习控制\n- 强化学习与最优控制\n- 数据驱动预测控制"},
+		{"id":"512410249bea50a9","type":"text","x":319,"y":310,"width":342,"height":128,"text":"### 12.5　安全控制\n\n怎样使系统始终留在安全区域内？","color":"#317B90"},
+		{"id":"b681886ca40f5aa7","type":"text","x":760,"y":310,"width":450,"height":128,"text":"- 控制障碍函数 CBF\n- 安全不变集\n- 安全约束优化"}
+	],
+	"edges":[
+		{"id":"0466196dc6cc57b3","fromNode":"6323a6a7054351db","fromSide":"right","fromEnd":"none","toNode":"47895ffe8ee95043","toSide":"left","toEnd":"none","color":"#317B90"},
+		{"id":"61ffe4b77cca544c","fromNode":"47895ffe8ee95043","fromSide":"right","fromEnd":"none","toNode":"4b5bbf7ed3685fb4","toSide":"left","toEnd":"none","color":"#317B90"},
+		{"id":"42bbff5f3a0a5014","fromNode":"6323a6a7054351db","fromSide":"right","fromEnd":"none","toNode":"17a41e770b625909","toSide":"left","toEnd":"none","color":"#317B90"},
+		{"id":"3ef530a9bab65043","fromNode":"17a41e770b625909","fromSide":"right","fromEnd":"none","toNode":"c55353bc01a650d6","toSide":"left","toEnd":"none","color":"#317B90"},
+		{"id":"a58702650d315624","fromNode":"6323a6a7054351db","fromSide":"right","fromEnd":"none","toNode":"f99c9e41349453b5","toSide":"left","toEnd":"none","color":"#317B90"},
+		{"id":"0c32853793255639","fromNode":"f99c9e41349453b5","fromSide":"right","fromEnd":"none","toNode":"593eb51af00f5bb3","toSide":"left","toEnd":"none","color":"#317B90"},
+		{"id":"5ba525161f395d1a","fromNode":"6323a6a7054351db","fromSide":"right","fromEnd":"none","toNode":"d3770a75e05c540c","toSide":"left","toEnd":"none","color":"#317B90"},
+		{"id":"1f6dfce4f374516b","fromNode":"d3770a75e05c540c","fromSide":"right","fromEnd":"none","toNode":"4b0eef540206580d","toSide":"left","toEnd":"none","color":"#317B90"},
+		{"id":"56212c02257c52fb","fromNode":"6323a6a7054351db","fromSide":"right","fromEnd":"none","toNode":"512410249bea50a9","toSide":"left","toEnd":"none","color":"#317B90"},
+		{"id":"189b78c5d23f586e","fromNode":"512410249bea50a9","fromSide":"right","fromEnd":"none","toNode":"b681886ca40f5aa7","toSide":"left","toEnd":"none","color":"#317B90"}
+	]
+}

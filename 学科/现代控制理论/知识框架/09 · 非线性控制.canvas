@@ -1,0 +1,23 @@
+{
+	"nodes":[
+		{"id":"31452ae72e9f5c09","type":"text","x":-162,"y":-137,"width":324,"height":274,"text":"**第 09 章　·　非线性与鲁棒性**\n\n## 非线性控制\n\n当线性近似不足以描述系统时，如何分析运动并设计控制律？\n\n[[08 · 状态估计与随机控制.canvas|‹ 上一章]]　·　**[[现代控制理论 · 知识树.canvas|总览]]**　·　[[10 · 鲁棒控制.canvas|下一章 ›]]","color":"#B85863"},
+		{"id":"c61eadcb67c65688","type":"text","x":319,"y":-332,"width":342,"height":128,"text":"### 09.1　非线性系统分析\n\n非线性会产生哪些特殊运动？","color":"#B85863"},
+		{"id":"0c0964912fd55c51","type":"text","x":760,"y":-332,"width":450,"height":128,"text":"- 相平面法\n- 极限环与分岔\n- 中心流形理论"},
+		{"id":"01a79bb608745b5a","type":"text","x":319,"y":-160,"width":342,"height":128,"text":"### 09.2　非线性稳定性\n\n如何分析输入和能量对稳定性的影响？","color":"#B85863"},
+		{"id":"0351837b9f7656ef","type":"text","x":760,"y":-160,"width":450,"height":128,"text":"- 输入状态稳定性 ISS\n- 无源性与耗散性\n- 绝对稳定性"},
+		{"id":"355bd783b8315c24","type":"text","x":319,"y":12,"width":342,"height":128,"text":"### 09.3　反馈线性化\n\n如何利用反馈和坐标变换简化系统？","color":"#B85863"},
+		{"id":"ab175a0f0bb85540","type":"text","x":760,"y":12,"width":450,"height":128,"text":"- Lie 导数\n- 相对阶\n- 坐标变换与零动态"},
+		{"id":"dcaf8dca33515ab6","type":"text","x":319,"y":194,"width":342,"height":128,"text":"### 09.4　非线性控制器设计\n\n如何利用非线性结构构造控制律？","color":"#B85863"},
+		{"id":"a3ac40cac6ae5714","type":"text","x":760,"y":184,"width":450,"height":148,"text":"- 滑模控制\n- 反步法\n- 控制李雅普诺夫函数\n- 无源性控制"}
+	],
+	"edges":[
+		{"id":"226c169d272c521d","fromNode":"31452ae72e9f5c09","fromSide":"right","fromEnd":"none","toNode":"c61eadcb67c65688","toSide":"left","toEnd":"none","color":"#B85863"},
+		{"id":"d36f2a185fa6584d","fromNode":"c61eadcb67c65688","fromSide":"right","fromEnd":"none","toNode":"0c0964912fd55c51","toSide":"left","toEnd":"none","color":"#B85863"},
+		{"id":"47f9dbf9bd425ea1","fromNode":"31452ae72e9f5c09","fromSide":"right","fromEnd":"none","toNode":"01a79bb608745b5a","toSide":"left","toEnd":"none","color":"#B85863"},
+		{"id":"e74308d6449b53eb","fromNode":"01a79bb608745b5a","fromSide":"right","fromEnd":"none","toNode":"0351837b9f7656ef","toSide":"left","toEnd":"none","color":"#B85863"},
+		{"id":"7c67fb2435d858e6","fromNode":"31452ae72e9f5c09","fromSide":"right","fromEnd":"none","toNode":"355bd783b8315c24","toSide":"left","toEnd":"none","color":"#B85863"},
+		{"id":"11859879e28e5d27","fromNode":"355bd783b8315c24","fromSide":"right","fromEnd":"none","toNode":"ab175a0f0bb85540","toSide":"left","toEnd":"none","color":"#B85863"},
+		{"id":"f4befb62d28457cc","fromNode":"31452ae72e9f5c09","fromSide":"right","fromEnd":"none","toNode":"dcaf8dca33515ab6","toSide":"left","toEnd":"none","color":"#B85863"},
+		{"id":"59c09d8be6ba548c","fromNode":"dcaf8dca33515ab6","fromSide":"right","fromEnd":"none","toNode":"a3ac40cac6ae5714","toSide":"left","toEnd":"none","color":"#B85863"}
+	]
+}

@@ -1,0 +1,35 @@
+{
+	"nodes":[
+		{"id":"75b2d736fbbc58f7","type":"text","x":-162,"y":-137,"width":324,"height":274,"text":"**第 04 章　·　运动与结构**\n\n## 系统结构分析\n\n输入能驱动哪些状态？从输出又能还原哪些状态？\n\n[[03 · 系统运动分析.canvas|‹ 上一章]]　·　**[[现代控制理论 · 知识树.canvas|总览]]**　·　[[05 · 稳定性理论.canvas|下一章 ›]]","color":"#3676AF"},
+		{"id":"44b704361426587b","type":"text","x":319,"y":-497,"width":342,"height":128,"text":"### 04.1　能控性\n\n能否用输入把状态送到目标位置？","color":"#3676AF"},
+		{"id":"af1647f8db5459a4","type":"text","x":760,"y":-525,"width":450,"height":82,"text":"完全能控性  \n能达性　·　输出能控性"},
+		{"id":"d49f61be6a215e45","type":"text","x":760,"y":-423,"width":450,"height":82,"text":"能控矩阵秩判据　·　PBH 判据  \n能控 Gram 矩阵"},
+		{"id":"3256f60b5f145a4a","type":"text","x":319,"y":-279,"width":342,"height":128,"text":"### 04.2　能观性\n\n如何由已知输入和输出重构状态？","color":"#3676AF"},
+		{"id":"7e3d0f90fe4a5f99","type":"text","x":760,"y":-307,"width":450,"height":82,"text":"完全能观性　·　状态重构  \n能控与能观的对偶性"},
+		{"id":"17a0f615a31d5054","type":"text","x":760,"y":-205,"width":450,"height":82,"text":"能观矩阵秩判据　·　PBH 判据  \n能观 Gram 矩阵"},
+		{"id":"7f7d76162d645c78","type":"text","x":319,"y":-89,"width":342,"height":128,"text":"### 04.3　结构分解\n\n各类模态分别位于哪个子空间？","color":"#3676AF"},
+		{"id":"30cf5538ed5256f9","type":"text","x":760,"y":-89,"width":450,"height":128,"text":"- 能控性分解\n- 能观性分解\n- Kalman 四分解"},
+		{"id":"600093129c305430","type":"text","x":319,"y":73,"width":342,"height":128,"text":"### 04.4　系统实现\n\n多少个状态可以实现同一输入输出关系？","color":"#3676AF"},
+		{"id":"90be989c929e5ccf","type":"text","x":760,"y":73,"width":450,"height":128,"text":"- 传递函数矩阵的实现\n- 最小实现\n- 最小实现的唯一性与相似性"},
+		{"id":"42c29030a4085478","type":"text","x":319,"y":235,"width":342,"height":128,"text":"### 04.5　零极点结构\n\n传递函数中可能隐藏哪些模态？","color":"#3676AF"},
+		{"id":"dc94eacd95ce5afb","type":"text","x":760,"y":235,"width":450,"height":128,"text":"- 系统极点与传输零点\n- 零极点相消\n- 隐藏模态"},
+		{"id":"ca2851eaf0cb52cb","type":"text","x":319,"y":397,"width":342,"height":128,"text":"### 04.6　弱化条件\n\n不能任意配置极点时还能否稳定？","color":"#3676AF"},
+		{"id":"a8ec2e0fa3f257a6","type":"text","x":760,"y":397,"width":450,"height":128,"text":"- 可稳定性\n- 可检测性\n- 不可移动模态"}
+	],
+	"edges":[
+		{"id":"6fb0b5cdb9e357e3","fromNode":"75b2d736fbbc58f7","fromSide":"right","fromEnd":"none","toNode":"44b704361426587b","toSide":"left","toEnd":"none","color":"#3676AF"},
+		{"id":"3010fc7620635a68","fromNode":"44b704361426587b","fromSide":"right","fromEnd":"none","toNode":"af1647f8db5459a4","toSide":"left","toEnd":"none","color":"#3676AF"},
+		{"id":"5c3f25f59a9e5239","fromNode":"44b704361426587b","fromSide":"right","fromEnd":"none","toNode":"d49f61be6a215e45","toSide":"left","toEnd":"none","color":"#3676AF"},
+		{"id":"16ef3f9592505f7d","fromNode":"75b2d736fbbc58f7","fromSide":"right","fromEnd":"none","toNode":"3256f60b5f145a4a","toSide":"left","toEnd":"none","color":"#3676AF"},
+		{"id":"f82f62c4a3525798","fromNode":"3256f60b5f145a4a","fromSide":"right","fromEnd":"none","toNode":"7e3d0f90fe4a5f99","toSide":"left","toEnd":"none","color":"#3676AF"},
+		{"id":"294b67346e935b73","fromNode":"3256f60b5f145a4a","fromSide":"right","fromEnd":"none","toNode":"17a0f615a31d5054","toSide":"left","toEnd":"none","color":"#3676AF"},
+		{"id":"438fdd552ec65478","fromNode":"75b2d736fbbc58f7","fromSide":"right","fromEnd":"none","toNode":"7f7d76162d645c78","toSide":"left","toEnd":"none","color":"#3676AF"},
+		{"id":"b1b92dd353f95f15","fromNode":"7f7d76162d645c78","fromSide":"right","fromEnd":"none","toNode":"30cf5538ed5256f9","toSide":"left","toEnd":"none","color":"#3676AF"},
+		{"id":"4f0c8de452f8598b","fromNode":"75b2d736fbbc58f7","fromSide":"right","fromEnd":"none","toNode":"600093129c305430","toSide":"left","toEnd":"none","color":"#3676AF"},
+		{"id":"59692ddd476a5036","fromNode":"600093129c305430","fromSide":"right","fromEnd":"none","toNode":"90be989c929e5ccf","toSide":"left","toEnd":"none","color":"#3676AF"},
+		{"id":"88a5d926c613552b","fromNode":"75b2d736fbbc58f7","fromSide":"right","fromEnd":"none","toNode":"42c29030a4085478","toSide":"left","toEnd":"none","color":"#3676AF"},
+		{"id":"c3a3bd943bb25e57","fromNode":"42c29030a4085478","fromSide":"right","fromEnd":"none","toNode":"dc94eacd95ce5afb","toSide":"left","toEnd":"none","color":"#3676AF"},
+		{"id":"a478ee4e12595676","fromNode":"75b2d736fbbc58f7","fromSide":"right","fromEnd":"none","toNode":"ca2851eaf0cb52cb","toSide":"left","toEnd":"none","color":"#3676AF"},
+		{"id":"0521e7720e51548b","fromNode":"ca2851eaf0cb52cb","fromSide":"right","fromEnd":"none","toNode":"a8ec2e0fa3f257a6","toSide":"left","toEnd":"none","color":"#3676AF"}
+	]
+}
