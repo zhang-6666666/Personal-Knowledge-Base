@@ -6,7 +6,7 @@
 		{"id":"3a680d1bf7f65516","type":"text","text":"**(b) [[能观性与能观分解|能观分解]]**\n\n$$Q_o=\\begin{bmatrix}0&1&1\\\\0&-1&2\\\\0&1&4\\end{bmatrix}$$\n\n第 1 列全零，秩为 2。","x":560,"y":250,"width":350,"height":200,"color":"6"},
 		{"id":"3859c433e5dd177b","type":"text","text":"**能观 $(x_2,x_3)$，不能观 $x_1$**\n\n$y=x_2+x_3$，$\\ker Q_o=\\operatorname{span}\\{e_1\\}$。\n\n改变 $x_1(0)$ 不会改变 $x_2,x_3$ 的轨迹，因而不影响输出。","x":1010,"y":250,"width":410,"height":200,"color":"6"},
 		{"id":"617dbac735ca0f65","type":"text","text":"**(c) [[传递函数]]**\n\n令 $x(0)=0$，则 $X_2(s)=0$。\n\n$(s-2)X_3(s)=U(s)$\n\n$Y(s)=X_3(s)$","x":560,"y":500,"width":350,"height":200,"color":"4"},
-		{"id":"4c39c8d8c7f51ad7","type":"text","text":"**仅 $x_3$ 同时能控且能观**\n\n$$G(s)=\\frac{1}{s-2}$$\n\n[[Exercise-2 第1题 · 能控分解、能观分解与传递函数#考试步骤|考试步骤]]　·　[[能控性、能观性与传递函数.canvas|章节白板]]","x":1010,"y":500,"width":410,"height":200,"color":"4"}
+		{"id":"4c39c8d8c7f51ad7","type":"text","text":"**仅 $x_3$ 同时能控且能观**\n\n$$G(s)=\\frac{1}{s-2}$$\n\n[[Exercise-2 第1题 · 能控分解、能观分解与传递函数#考试步骤|考试步骤]]　·　[[04 · 系统结构分析.canvas|第 04 章]]","x":1010,"y":500,"width":410,"height":200,"color":"4"}
 	],
 	"edges":[
 		{"id":"65aa44f44c57efb4","fromNode":"39ac32c0192ba212","fromSide":"right","toNode":"dea125bb8d3ce95d","toSide":"left","color":"5"},

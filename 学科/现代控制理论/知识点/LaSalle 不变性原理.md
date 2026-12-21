@@ -38,4 +38,4 @@ $$
 [延伸阅读 · MIT《Lyapunov Analysis》](https://underactuated.mit.edu/lyapunov.html)
 
 ---
-[[非线性系统稳定性.canvas|非线性系统稳定性]]　·　[[现代控制理论.canvas|学科总览]]
+[[05 · 稳定性理论.canvas|05 · 稳定性理论]]　·　[[现代控制理论.canvas|学科总览]]

@@ -1,21 +1,21 @@
 {
 	"nodes":[
-		{"id":"fe4dea9d8ba853b3","type":"text","x":-162,"y":-137,"width":324,"height":274,"text":"**第 05 章　·　稳定与综合**\n\n## 稳定性理论\n\n系统受到扰动后，能否保持在平衡点附近或重新回到平衡点？\n\n[[04 · 系统结构分析.canvas|‹ 上一章]]　·　**[[现代控制理论 · 知识树.canvas|总览]]**　·　[[06 · 控制系统综合.canvas|下一章 ›]]","color":"#7756AD"},
+		{"id":"fe4dea9d8ba853b3","type":"text","x":-162,"y":-137,"width":324,"height":274,"text":"**第 05 章　·　稳定与综合**\n\n## 稳定性理论\n\n系统受到扰动后，能否保持在平衡点附近或重新回到平衡点？\n\n[[04 · 系统结构分析.canvas|‹ 上一章]]　·　**[[现代控制理论.canvas|总览]]**　·　[[06 · 控制系统综合.canvas|下一章 ›]]","color":"#7756AD"},
 		{"id":"f0ef343942b55001","type":"text","x":319,"y":-535,"width":342,"height":128,"text":"### 05.1　稳定性的基本概念\n\n需要证明哪一种稳定性？","color":"#7756AD"},
-		{"id":"95c74a957aed5973","type":"text","x":760,"y":-563,"width":450,"height":82,"text":"平衡状态　·　李雅普诺夫稳定  \n渐近稳定与指数稳定"},
+		{"id":"95c74a957aed5973","type":"text","x":760,"y":-563,"width":450,"height":82,"text":"[[平衡点与稳定性|平衡状态]]　·　李雅普诺夫稳定  \n渐近稳定与指数稳定"},
 		{"id":"f28fc044115c5329","type":"text","x":760,"y":-461,"width":450,"height":82,"text":"局部稳定与全局稳定  \n内部稳定与 BIBO 稳定　·　吸引域"},
 		{"id":"53043c75cab65947","type":"text","x":319,"y":-317,"width":342,"height":128,"text":"### 05.2　线性系统稳定性\n\n连续和离散系统的稳定区域在哪？","color":"#7756AD"},
 		{"id":"c2e159d9872e5450","type":"text","x":760,"y":-345,"width":450,"height":82,"text":"特征值判据　·　Hurwitz 稳定性  \nRouth 判据"},
 		{"id":"de7e9c1f499c5475","type":"text","x":760,"y":-243,"width":450,"height":82,"text":"离散系统稳定性　·　单位圆判据  \nSchur 与 Jury 判据"},
 		{"id":"be0ff24458f45120","type":"text","x":319,"y":-127,"width":342,"height":128,"text":"### 05.3　李雅普诺夫第一法\n\n何时可以用线性化判断局部稳定？","color":"#7756AD"},
-		{"id":"4b1eb9d6a25c5119","type":"text","x":760,"y":-127,"width":450,"height":128,"text":"- 间接法与局部线性化\n- 雅可比矩阵特征值\n- 临界情形与判据局限"},
-		{"id":"d68679d5ce405cbb","type":"text","x":319,"y":63,"width":342,"height":128,"text":"### 05.4　李雅普诺夫第二法\n\n怎样构造函数并判断它是否下降？","color":"#7756AD"},
-		{"id":"e3ce54b953de50ba","type":"text","x":760,"y":35,"width":450,"height":82,"text":"正定性与负定性  \n径向无界性　·　沿系统轨迹求导"},
-		{"id":"82200bc38cb054e8","type":"text","x":760,"y":137,"width":450,"height":82,"text":"能量函数法　·　变量梯度法  \nKrasovskii 法"},
+		{"id":"4b1eb9d6a25c5119","type":"text","x":760,"y":-127,"width":450,"height":128,"text":"- 间接法与局部线性化\n- 雅可比矩阵[[特征值]]\n- [[线性化判稳的边界|临界情形与判据局限]]"},
+		{"id":"d68679d5ce405cbb","type":"text","x":319,"y":63,"width":342,"height":128,"text":"### 05.4　[[李雅普诺夫直接法|李雅普诺夫第二法]]\n\n怎样构造函数并判断它是否下降？","color":"#7756AD"},
+		{"id":"e3ce54b953de50ba","type":"text","x":760,"y":35,"width":450,"height":82,"text":"正定性与负定性  \n[[正定性与径向无界性|径向无界性]]　·　沿系统轨迹求导"},
+		{"id":"82200bc38cb054e8","type":"text","x":760,"y":137,"width":450,"height":82,"text":"能量函数法　·　变量梯度法  \nKrasovskii 法　·　[[Exercise-2 第3题 · Krasovskii 法求参数范围#考试步骤|第 3 题]]"},
 		{"id":"9e032d1847b95707","type":"text","x":319,"y":253,"width":342,"height":128,"text":"### 05.5　李雅普诺夫方程\n\n怎样用矩阵方程判定线性系统稳定？","color":"#7756AD"},
-		{"id":"2e414bcdb3fb59fc","type":"text","x":760,"y":253,"width":450,"height":128,"text":"- 连续系统矩阵方程\n- 离散系统 Stein 方程\n- 正定解与稳定性"},
-		{"id":"653a2444ce3b50e6","type":"text","x":319,"y":425,"width":342,"height":128,"text":"### 05.6　LaSalle 不变性原理\n\n导数为零时轨迹能一直留在哪里？","color":"#7756AD"},
-		{"id":"12e7225491b15e12","type":"text","x":760,"y":415,"width":450,"height":148,"text":"- 正不变集\n- 零导数集\n- 最大不变集\n- 全局渐近稳定性"}
+		{"id":"2e414bcdb3fb59fc","type":"text","x":760,"y":253,"width":450,"height":128,"text":"- 连续系统矩阵方程　·　[[Exercise-2 第4题 · 李雅普诺夫方程与阶跃响应#考试步骤|第 4 题]]\n- 离散系统 Stein 方程\n- 正定解与稳定性"},
+		{"id":"653a2444ce3b50e6","type":"text","x":319,"y":425,"width":342,"height":128,"text":"### 05.6　[[LaSalle 不变性原理]]\n\n导数为零时轨迹能一直留在哪里？","color":"#7756AD"},
+		{"id":"12e7225491b15e12","type":"text","x":760,"y":415,"width":450,"height":148,"text":"- 正不变集\n- 零导数集\n- [[最大不变集]]\n- 全局渐近稳定性　·　[[Exercise-2 第2题 · 非线性系统稳定性#考试步骤|第 2 题]]　·　[[第2题 · 稳定性判定思维导图.canvas|解题导图]]"}
 	],
 	"edges":[
 		{"id":"ef8cbb43c64e5f74","fromNode":"fe4dea9d8ba853b3","fromSide":"right","fromEnd":"none","toNode":"f0ef343942b55001","toSide":"left","toEnd":"none","color":"#7756AD"},
