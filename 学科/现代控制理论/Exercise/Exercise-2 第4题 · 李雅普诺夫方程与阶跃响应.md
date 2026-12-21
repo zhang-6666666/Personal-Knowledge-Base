@@ -21,105 +21,149 @@ $$
 **Answer**<br>
 <span style="color:var(--text-muted, #858b96);font-size:0.92em">（解答）</span>
 
-**(a) 1. Set $u=0$ and form the Lyapunov equation.**<br>
-<span style="color:var(--text-muted, #858b96);font-size:0.92em">（令输入为零，列出李雅普诺夫方程。）</span>
+**(a) 1. Set up the Lyapunov equation.**<br>
+<span style="color:var(--text-muted, #858b96);font-size:0.92em">（列李雅普诺夫方程。）</span>
 
 $$
-V=x^TPx,\qquad P=P^T=(p_{ij}),\qquad Q=\operatorname{diag}(20,20,16)\succ0.
-$$
-
-$$
-A^TP+PA=-Q.
-$$
-
-**2. Equate the six independent entries and solve for $P$.**<br>
-<span style="color:var(--text-muted, #858b96);font-size:0.92em">（比较六个独立元素，解出对称矩阵 P。）</span>
-
-$$
-\begin{aligned}
-20p_{13}&=20, &p_{11}&=15p_{13}+10p_{23},\\
-2p_{12}-30p_{23}&=-20, &p_{12}&=10p_{13}+10p_{33},\\
-2p_{23}-20p_{33}&=-16, &p_{22}&=10p_{23}+15p_{33}-p_{13}.
-\end{aligned}
+u=0,\qquad \dot x=Ax,\qquad V(x)=x^TPx.
 $$
 
 $$
-p_{13}=1,\quad p_{33}=1,\quad p_{23}=2
-\quad\Longrightarrow\quad
-P=\begin{bmatrix}35&20&1\\20&34&2\\1&2&1\end{bmatrix}.
+P=\begin{bmatrix}
+p_{11}&p_{12}&p_{13}\\
+p_{12}&p_{22}&p_{23}\\
+p_{13}&p_{23}&p_{33}
+\end{bmatrix},\qquad Q=I_3\succ0.
 $$
 
-**3. Check positive definiteness and evaluate $\dot V$.**<br>
-<span style="color:var(--text-muted, #858b96);font-size:0.92em">（检验 P 的正定性并计算 V 的导数。）</span>
-
 $$
-\Delta_1=35,\qquad \Delta_2=35\cdot34-20^2=790,\qquad
-\Delta_3=\det P=696.
+\dot V=x^T(A^TP+PA)x,\qquad A^TP+PA=-I_3.
 $$
 
-All leading principal minors are positive, so $P\succ0$.<br>
-<span style="color:var(--text-muted, #858b96);font-size:0.92em">（各阶顺序主子式均为正，故 P 正定。）</span>
+**2. Solve for $P$.**<br>
+<span style="color:var(--text-muted, #858b96);font-size:0.92em">（求解矩阵 P。）</span>
 
 $$
-\dot V=x^T(A^TP+PA)x=-20x_1^2-20x_2^2-16x_3^2<0
-\quad(x\ne0).
-$$
-
-Since $V$ is positive definite and radially unbounded, the origin is **globally asymptotically stable**.<br>
-<span style="color:var(--text-muted, #858b96);font-size:0.92em">（V 正定且径向无界，沿轨迹的导数负定，故原点全局渐近稳定。）</span>
-
-**(b) 1. Find the zero-state output for a unit step.**<br>
-<span style="color:var(--text-muted, #858b96);font-size:0.92em">（求单位阶跃输入下的零状态输出。）</span>
-
-$$
-x(0)=0,\quad U(s)=\frac1s,\qquad
-X_2=sX_1,\quad X_3=s^2X_1.
+\begin{cases}
+-20p_{13}=-1,\\
+p_{11}-15p_{13}-10p_{23}=0,\\
+p_{12}-10p_{13}-10p_{33}=0,\\
+2p_{12}-30p_{23}=-1,\\
+p_{13}+p_{22}-10p_{23}-15p_{33}=0,\\
+2p_{23}-20p_{33}=-1.
+\end{cases}
 $$
 
 $$
 \begin{aligned}
-(s^3+10s^2+15s+10)X_1&=10U,\\
-Y(s)&=(s+1)X_1.
+p_{13}&=\frac1{20},\qquad
+p_{12}=10p_{33}+\frac12=p_{23}+1,\\
+2(p_{23}+1)-30p_{23}&=-1
+\quad\Longrightarrow\quad p_{23}=\frac3{28}.
 \end{aligned}
 $$
 
 $$
-G(s)=\frac{10(s+1)}{s^3+10s^2+15s+10},\qquad
-Y(s)=\frac{10(s+1)}{s(s^3+10s^2+15s+10)}.
-$$
-
-**2. Invert the Laplace transform.**<br>
-<span style="color:var(--text-muted, #858b96);font-size:0.92em">（作部分分式展开并求拉普拉斯反变换。）</span>
-
-$$
-p_0=0,\quad p_1\approx-8.34636,\quad
-p_{2,3}\approx-0.82682\pm0.71728j.
+p_{33}=\frac{17}{280},\quad p_{12}=\frac{31}{28},\quad
+p_{11}=\frac{51}{28},\quad p_{22}=\frac{541}{280}.
 $$
 
 $$
-r_k=\lim_{s\to p_k}(s-p_k)Y(s),\qquad
-y(t)=\sum_{k=0}^{3}r_k e^{p_kt}.
+\boxed{P=\frac1{280}
+\begin{bmatrix}
+510&310&14\\
+310&541&30\\
+14&30&17
+\end{bmatrix}}
+$$
+
+**3. Test for stability.**<br>
+<span style="color:var(--text-muted, #858b96);font-size:0.92em">（判定稳定性。）</span>
+
+$$
+\begin{aligned}
+\Delta_1&=\frac{510}{280}>0,\\
+\Delta_2&=\frac{510\cdot541-310^2}{280^2}
+=\frac{179810}{280^2}>0,\\
+\Delta_3&=\det P=\frac{2752134}{280^3}>0.
+\end{aligned}
 $$
 
 $$
+P\succ0\quad\Longrightarrow\quad
+V(x)\ge\lambda_{\min}(P)\|x\|^2>0\quad(x\ne0).
+$$
+
+$$
+\dot V(x)=-x^Tx=-(x_1^2+x_2^2+x_3^2)<0\quad(x\ne0).
+$$
+
+By Lyapunov’s second method, the origin is **globally asymptotically stable**.<br>
+<span style="color:var(--text-muted, #858b96);font-size:0.92em">（由李雅普诺夫第二法，原点全局渐近稳定。）</span>
+
+**(b) 1. Find the transfer function.**<br>
+<span style="color:var(--text-muted, #858b96);font-size:0.92em">（求传递函数。）</span>
+
+$$
+x(0)=0,\qquad G(s)=\frac{Y(s)}{U(s)}=C(sI-A)^{-1}B.
+$$
+
+$$
+\begin{aligned}
+(sI-A)^{-1}B
+&=\begin{bmatrix}
+s&-1&0\\
+0&s&-1\\
+10&15&s+10
+\end{bmatrix}^{-1}
+\begin{bmatrix}0\\0\\10\end{bmatrix}\\
+&=\frac{10}{s^3+10s^2+15s+10}
+\begin{bmatrix}1\\s\\s^2\end{bmatrix}.
+\end{aligned}
+$$
+
+$$
+G(s)=\frac{10(s+1)}{s^3+10s^2+15s+10}.
+$$
+
+**2. Calculate the unit step response.**<br>
+<span style="color:var(--text-muted, #858b96);font-size:0.92em">（求单位阶跃响应。）</span>
+
+$$
+U(s)=\frac1s,\qquad
+Y(s)=G(s)U(s)=\frac{10(s+1)}{s(s^3+10s^2+15s+10)}.
+$$
+
+$$
+\begin{aligned}
+Y(s)\approx{}&\frac1s+\frac{0.15426}{s+8.34636}\\
+&+\frac{-1.15426(s+0.82682)+0.33316}
+{(s+0.82682)^2+0.71728^2}.
+\end{aligned}
+$$
+
+$$
+\boxed{
 \begin{aligned}
 y(t)\approx{}&1+0.15426e^{-8.34636t}\\
-&+e^{-0.82682t}\big[-1.15426\cos(0.71728t)\\
-&\hspace{6.5em}+0.46447\sin(0.71728t)\big],\quad t\ge0.
+&-1.15426e^{-0.82682t}\cos(0.71728t)\\
+&+0.46447e^{-0.82682t}\sin(0.71728t),\quad t\ge0.
 \end{aligned}
+}
 $$
 
-**3. Plot the response and mark the first peak.**<br>
-<span style="color:var(--text-muted, #858b96);font-size:0.92em">（画出单位阶跃响应曲线，标明首个峰值。）</span>
+**3. Plot the unit step response.**<br>
+<span style="color:var(--text-muted, #858b96);font-size:0.92em">（绘制单位阶跃响应曲线。）</span>
 
 $$
-y(0)=0,\qquad \dot y(0^+)=CB=0,\qquad
+y(0^+)=0,\qquad \dot y(0^+)=CB=0,\qquad
 y(\infty)=\lim_{s\to0}sY(s)=1.
 $$
 
 $$
-\dot y(t_p)=0,\quad t_p\approx2.653\,\mathrm{s},\quad
-y(t_p)\approx1.09094,\quad M_p\approx9.09\%.
+\dot y(t_p)=0
+\quad\Longrightarrow\quad
+t_p\approx2.653\,\mathrm{s},\qquad y(t_p)\approx1.0909.
 $$
 
 ![[Exercise-2-Q4-step.png|700]]
