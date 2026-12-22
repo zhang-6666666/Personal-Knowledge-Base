@@ -13,7 +13,9 @@
 		{"id":"411d5e65b8e45306","type":"text","text":"### 03.5　连续系统离散化\n\n采样会如何改变系统模型？","x":319,"y":197,"width":342,"height":128,"color":"#3676AF"},
 		{"id":"a6de411e1bce5fc6","type":"text","text":"- 采样与零阶保持\n- 精确离散化\n- 连续与离散极点映射","x":760,"y":197,"width":450,"height":128},
 		{"id":"ffacd047b9c45c30","type":"text","text":"### 03.6　动态响应\n\n怎样区分响应的来源和变化过程？","x":319,"y":369,"width":342,"height":128,"color":"#3676AF"},
-		{"id":"e84179bae8195ba5","type":"text","text":"- [[齐次状态方程与响应分解#零输入响应|零输入响应]]\n- [[齐次状态方程与响应分解#零状态响应|零状态响应]]\n- 脉冲响应与[[Exercise-2 第4题 · 李雅普诺夫方程与阶跃响应#考试步骤|阶跃响应]]\n- 暂态与稳态性能","x":760,"y":359,"width":450,"height":148}
+		{"id":"e84179bae8195ba5","type":"text","text":"- [[齐次状态方程与响应分解#零输入响应|零输入响应]]\n- [[齐次状态方程与响应分解#零状态响应|零状态响应]]\n- 脉冲响应与[[Exercise-2 第4题 · 李雅普诺夫方程与阶跃响应#考试步骤|阶跃响应]]\n- 暂态与稳态性能","x":760,"y":359,"width":450,"height":148},
+		{"id":"49e77568eb904bad","x":1400,"y":-418,"width":450,"height":203,"type":"text","text":"**[[矩阵指数#对角化法|对角化法]]**  \n① 解 $\\det(\\lambda I-A)=0$，求特征值。  \n② 解 $(A-\\lambda I)p=0$，选线性无关的特征向量。  \n　**互异根**　每个根取 1 个特征向量。  \n　**重根**　$k$ 重根需 $k$ 个，不足则用 [[矩阵指数#Jordan 分解法|Jordan 法]]。  \n③ 按列组成 $P=[p_1,\\ldots,p_n]$，求 $P^{-1}$。  \n④ 计算 $e^{At}=P\\,\\operatorname{diag}(e^{\\lambda_1 t},\\ldots,e^{\\lambda_n t})P^{-1}$。"},
+		{"id":"5236c343ebda7313","x":1400,"y":-161,"width":450,"height":162,"type":"text","text":"**[[矩阵指数#拉普拉斯逆变换法|拉普拉斯变换法]]**　（二阶矩阵常用）  \n① 写出 $sI-A$，将 $\\det(sI-A)$ 因式分解。  \n② 求逆矩阵 $F(s)=(sI-A)^{-1}$。  \n③ 各元素先约分，再做部分分式分解。  \n④ 逐项逆变换，得 $e^{At}=\\mathcal{L}^{-1}\\{F(s)\\}$。"}
 	],
 	"edges":[
 		{"id":"9b514ccb25b4517f","fromNode":"fe2f4232af045714","fromSide":"right","toNode":"62d8c0c2e1ea504a","toSide":"left","toEnd":"none","color":"#3676AF"},
@@ -28,6 +30,8 @@
 		{"id":"3f1ecfd685f6527b","fromNode":"fe2f4232af045714","fromSide":"right","toNode":"411d5e65b8e45306","toSide":"left","toEnd":"none","color":"#3676AF"},
 		{"id":"5fe1bce113a755c7","fromNode":"411d5e65b8e45306","fromSide":"right","toNode":"a6de411e1bce5fc6","toSide":"left","toEnd":"none","color":"#3676AF"},
 		{"id":"a49b53295bff5326","fromNode":"fe2f4232af045714","fromSide":"right","toNode":"ffacd047b9c45c30","toSide":"left","toEnd":"none","color":"#3676AF"},
-		{"id":"0c06e36cac8d590b","fromNode":"ffacd047b9c45c30","fromSide":"right","toNode":"e84179bae8195ba5","toSide":"left","toEnd":"none","color":"#3676AF"}
+		{"id":"0c06e36cac8d590b","fromNode":"ffacd047b9c45c30","fromSide":"right","toNode":"e84179bae8195ba5","toSide":"left","toEnd":"none","color":"#3676AF"},
+		{"id":"e37508be2e3d7cc5","fromNode":"ac796f79e7a35a2b","fromSide":"right","toNode":"49e77568eb904bad","toSide":"left"},
+		{"id":"f89a652b5d1218de","fromNode":"ac796f79e7a35a2b","fromSide":"right","toNode":"5236c343ebda7313","toSide":"left"}
 	]
 }
