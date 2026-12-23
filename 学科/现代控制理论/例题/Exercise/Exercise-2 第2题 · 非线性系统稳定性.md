@@ -71,3 +71,31 @@ $$
 
 The largest invariant subset of $E$ is $\{0\}$. Hence the origin is **globally asymptotically stable**.<br>
 <span style="color:var(--text-muted, #858b96);font-size:0.92em">（集合 E 中的最大不变集只有原点，故原点全局渐近稳定。）</span>
+
+# 复习时的两个问题
+
+## 线性化为什么在这里停下
+
+第 2 题给出 $\dot x_1=x_2,\ \dot x_2=-x_1^3-x_2$。在原点，
+
+$$
+F(x)=\begin{bmatrix}0&1\\-3x_1^2&-1\end{bmatrix},\qquad
+F(0)=\begin{bmatrix}0&1\\0&-1\end{bmatrix}.
+$$
+
+特征值为 $0,-1$。一阶近似丢掉了回复力 $-x_1^3$，第一法无法判定。改从原方程构造能量函数。
+
+## 怎样让交叉项抵消
+
+第 2 题中，$\dot x_1=x_2,\ \dot x_2=-x_1^3-x_2$。先对动能 $\tfrac12 x_2^2$ 求导，得到 $-x_1^3x_2-x_2^2$。要抵消第一项，就找一个对时间求导后等于 $x_1^3x_2$ 的函数。因为 $\dot x_1=x_2$，直接对 $x_1^3$ 积分即可。
+
+$$
+V=\tfrac14x_1^4+\tfrac12x_2^2,\qquad
+\dot V=x_1^3x_2-x_1^3x_2-x_2^2=-x_2^2.
+$$
+
+若要 $x_2(t)\equiv0$，必须有 $\dot x_2=-x_1^3=0$，故最大不变集只含原点。结合 $V$ 正定、径向无界和 $\dot V\le0$，由 LaSalle 得原点全局渐近稳定。
+
+# 相关笔记
+
+[[李雅普诺夫直接法#二阶系统的能量法|怎样选 V]]　·　[[LaSalle 不变性原理]]　·　[[第2题 · 稳定性判定思维导图.canvas|解题导图]]　·　[[05 · 稳定性理论.canvas|第 05 章]]

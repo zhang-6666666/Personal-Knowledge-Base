@@ -95,3 +95,7 @@ The origin is then a saddle. The exact range for global asymptotic stability is<
 $$
 \boxed{a\in(-\infty,-1]}.
 $$
+
+# 相关笔记
+
+[[Krasovskii 法]]　·　[[正定性与径向无界性]]　·　[[LaSalle 不变性原理]]　·　[[05 · 稳定性理论.canvas|第 05 章]]

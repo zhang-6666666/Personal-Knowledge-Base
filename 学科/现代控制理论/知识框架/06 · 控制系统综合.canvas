@@ -1,20 +1,22 @@
 {
 	"nodes":[
 		{"id":"4adf16222fae50f0","type":"text","x":-162,"y":-137,"width":324,"height":274,"text":"**第 06 章　·　稳定与综合**\n\n## 控制系统综合\n\n怎样选择控制律，在状态不能直接测量时仍能实现闭环目标？\n\n[[05 · 稳定性理论.canvas|‹ 上一章]]　·　**[[现代控制理论.canvas|总览]]**　·　[[07 · 最优控制.canvas|下一章 ›]]","color":"#7756AD"},
-		{"id":"69134c115bbd50cd","type":"text","x":319,"y":-545,"width":342,"height":128,"text":"### 06.1　反馈控制基础\n\n反馈信号可以从哪里获得？","color":"#7756AD"},
-		{"id":"fafcb68a1d035e5a","type":"text","x":760,"y":-555,"width":450,"height":148,"text":"- 状态反馈\n- 输出反馈\n- 动态补偿\n- 反馈对系统性质的影响"},
-		{"id":"e5df4d92821c5bb7","type":"text","x":319,"y":-345,"width":342,"height":128,"text":"### 06.2　[[状态反馈与极点配置|状态反馈极点配置]]\n\n如何用反馈增益改变闭环极点？","color":"#7756AD"},
-		{"id":"1ee1a8657ce653be","type":"text","x":760,"y":-373,"width":450,"height":82,"text":"[[状态反馈与极点配置#能否任意配置|极点配置条件]]　·　闭环矩阵 A−BK  \n期望特征多项式　·　[[状态反馈例题 · 共轭极点与二重极点|例题]]　·　[[Exercise-2 第6题 · 状态反馈与阶跃响应对比#考试步骤|第 6 题]]"},
-		{"id":"ab8827df731c5b3d","type":"text","x":760,"y":-271,"width":450,"height":82,"text":"[[状态反馈与极点配置#二阶单输入的系数比较法|系数比较法]]　·　能控标准型法  \nAckermann 公式"},
-		{"id":"ad170dd1d2a25157","type":"text","x":319,"y":-127,"width":342,"height":128,"text":"### 06.3　状态观测器\n\n如何让状态估计误差收敛？","color":"#7756AD"},
-		{"id":"02b0b717516f548c","type":"text","x":760,"y":-155,"width":450,"height":82,"text":"[[全维状态观测器]]　·　[[全维状态观测器例题 · 二重极点与相异实极点|例题]]　·　[[Exercise-2 第5题 · 全维状态观测器#考试步骤|第 5 题]]  \n降维状态观测器　·　[[全维状态观测器#为什么配置 A−GC|误差动态方程]]"},
-		{"id":"7a301713b52155f9","type":"text","x":760,"y":-53,"width":450,"height":82,"text":"观测器极点配置  \n[[全维状态观测器#单输出系数比较法|观测器增益设计]]　·　对偶系统设计法"},
-		{"id":"e69a0bec71f256a0","type":"text","x":319,"y":63,"width":342,"height":128,"text":"### 06.4　基于观测器的反馈\n\n控制器与观测器能否分别设计？","color":"#7756AD"},
-		{"id":"219eecc2d5bb5e81","type":"text","x":760,"y":63,"width":450,"height":128,"text":"- 分离原理\n- 动态输出反馈\n- 闭环系统特征值"},
-		{"id":"b95e00bf37135772","type":"text","x":319,"y":235,"width":342,"height":128,"text":"### 06.5　跟踪与抗扰设计\n\n如何跟踪参考信号并抑制扰动？","color":"#7756AD"},
-		{"id":"fefdae3c60ed5098","type":"text","x":760,"y":225,"width":450,"height":148,"text":"- 参考输入前馈\n- 积分增广\n- 内模原理\n- 稳态误差消除"},
-		{"id":"e6b77840130f54be","type":"text","x":319,"y":417,"width":342,"height":128,"text":"### 06.6　多变量系统解耦\n\n怎样减小不同输入输出通道的耦合？","color":"#7756AD"},
-		{"id":"3d667eaaf33d5810","type":"text","x":760,"y":407,"width":450,"height":148,"text":"- 输入输出解耦\n- 解耦矩阵\n- 相对阶\n- 零动态"}
+		{"id":"69134c115bbd50cd","type":"text","x":319,"y":-761,"width":342,"height":128,"text":"### 06.1　反馈控制基础\n\n反馈信号可以从哪里获得？","color":"#7756AD"},
+		{"id":"fafcb68a1d035e5a","type":"text","x":760,"y":-774,"width":476,"height":154,"text":"**状态能否直接测得？**\n\n状态可测 → [[状态反馈与极点配置|直接反馈]]　·　只测输出 → [[全维状态观测器|可先估计]]\n\n输出反馈　·　动态补偿　·　反馈对系统性质的影响"},
+		{"id":"e5df4d92821c5bb7","type":"text","x":319,"y":-504,"width":342,"height":128,"text":"### 06.2　[[状态反馈与极点配置|状态反馈极点配置]]\n\n如何用反馈增益改变闭环极点？","color":"#7756AD"},
+		{"id":"1ee1a8657ce653be","type":"text","x":760,"y":-582,"width":476,"height":124,"text":"**设计控制律，配置 $A-BK$ 的极点**\n\n[[能控性与能控分解#秩判据|先查能控性]]　·　[[状态反馈与极点配置#能否任意配置|哪些极点不能移动]]"},
+		{"id":"ab8827df731c5b3d","type":"text","x":760,"y":-418,"width":476,"height":132,"text":"[[状态反馈与极点配置#二阶单输入的系数比较法|系数比较法]]　·　[[能控与能观标准型|标准型法]]　·　Ackermann 公式\n\n[[状态反馈例题 · 共轭极点与二重极点|共轭极点和重根]]　·　[[Exercise-2 第6题 · 状态反馈与阶跃响应对比#考试步骤|第 6 题 · 反馈前后]]"},
+		{"id":"ad170dd1d2a25157","type":"text","x":319,"y":-125,"width":342,"height":128,"text":"### 06.3　状态观测器\n\n如何让状态估计误差收敛？","color":"#7756AD"},
+		{"id":"02b0b717516f548c","type":"text","x":760,"y":-207,"width":476,"height":124,"text":"**修正估计误差，配置 $A-GC$ 的极点**\n\n[[能观性与能观分解#秩判据|先查能观性]]　·　[[全维状态观测器#为什么配置 A−GC|误差方程]]　·　降维状态观测器"},
+		{"id":"7a301713b52155f9","type":"text","x":760,"y":-41,"width":476,"height":130,"text":"[[全维状态观测器#单输出系数比较法|单输出系数比较法]]　·　对偶系统设计法\n\n[[全维状态观测器例题 · 二重极点与相异实极点|二阶例题]]　·　[[Exercise-2 第5题 · 全维状态观测器#考试步骤|第 5 题 · 三阶观测器]]"},
+		{"id":"e69a0bec71f256a0","type":"text","x":319,"y":154,"width":342,"height":128,"text":"### 06.4　基于观测器的反馈\n\n控制器与观测器能否分别设计？","color":"#7756AD"},
+		{"id":"219eecc2d5bb5e81","type":"text","x":760,"y":152,"width":476,"height":132,"text":"**用估计状态代替真实状态做反馈**\n\n[[全维状态观测器#分离原理|分离原理]]　·　动态输出反馈　·　闭环系统特征值"},
+		{"id":"b95e00bf37135772","type":"text","x":319,"y":373,"width":342,"height":128,"text":"### 06.5　跟踪与抗扰设计\n\n如何跟踪参考信号并抑制扰动？","color":"#7756AD"},
+		{"id":"fefdae3c60ed5098","type":"text","x":760,"y":361,"width":476,"height":152,"text":"[[状态反馈与极点配置#配好极点，阶跃响应就会趋于 1 吗|闭环稳定，阶跃响应就会趋于 1 吗？]]\n\n参考输入前馈　·　积分增广　·　内模原理\n\n稳态误差消除"},
+		{"id":"e6b77840130f54be","type":"text","x":319,"y":593,"width":342,"height":128,"text":"### 06.6　多变量系统解耦\n\n怎样减小不同输入输出通道的耦合？","color":"#7756AD"},
+		{"id":"3d667eaaf33d5810","type":"text","x":760,"y":596,"width":476,"height":122,"text":"输入输出解耦　·　解耦矩阵\n\n相对阶　·　零动态"},
+		{"id":"a09fb05f0ab2dc1e","type":"file","file":"学科/现代控制理论/知识点/状态反馈与极点配置.md","x":1420,"y":-600,"width":556,"height":320},
+		{"id":"c26464a395bb8170","type":"file","file":"学科/现代控制理论/知识点/全维状态观测器.md","x":1420,"y":-221,"width":556,"height":320}
 	],
 	"edges":[
 		{"id":"4587267e30795f2a","fromNode":"4adf16222fae50f0","fromSide":"right","fromEnd":"none","toNode":"69134c115bbd50cd","toSide":"left","toEnd":"none","color":"#7756AD"},
@@ -30,6 +32,8 @@
 		{"id":"8acd95d9db1c55d4","fromNode":"4adf16222fae50f0","fromSide":"right","fromEnd":"none","toNode":"b95e00bf37135772","toSide":"left","toEnd":"none","color":"#7756AD"},
 		{"id":"0b3bd029bf87510e","fromNode":"b95e00bf37135772","fromSide":"right","fromEnd":"none","toNode":"fefdae3c60ed5098","toSide":"left","toEnd":"none","color":"#7756AD"},
 		{"id":"34623e43dd665b5f","fromNode":"4adf16222fae50f0","fromSide":"right","fromEnd":"none","toNode":"e6b77840130f54be","toSide":"left","toEnd":"none","color":"#7756AD"},
-		{"id":"4680488862cc5819","fromNode":"e6b77840130f54be","fromSide":"right","fromEnd":"none","toNode":"3d667eaaf33d5810","toSide":"left","toEnd":"none","color":"#7756AD"}
+		{"id":"4680488862cc5819","fromNode":"e6b77840130f54be","fromSide":"right","fromEnd":"none","toNode":"3d667eaaf33d5810","toSide":"left","toEnd":"none","color":"#7756AD"},
+		{"id":"cb07cb2d1b5c3062","fromNode":"ab8827df731c5b3d","fromSide":"right","toNode":"a09fb05f0ab2dc1e","toSide":"left","color":"#7756AD","label":"求反馈增益 K"},
+		{"id":"19af10160438960b","fromNode":"7a301713b52155f9","fromSide":"right","toNode":"c26464a395bb8170","toSide":"left","color":"#7756AD","label":"求观测器增益 G"}
 	]
 }

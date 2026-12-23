@@ -1,21 +1,23 @@
 {
 	"nodes":[
 		{"id":"fe2f4232af045714","type":"text","text":"**第 03 章　·　运动与结构**\n\n## 系统运动分析\n\n给定初始状态和输入，状态与输出将怎样随时间变化？\n\n[[02 · 状态空间建模.canvas|‹ 上一章]]　·　**[[现代控制理论.canvas|总览]]**　·　[[04 · 系统结构分析.canvas|下一章 ›]]","x":-162,"y":-137,"width":324,"height":274,"color":"#3676AF"},
-		{"id":"62d8c0c2e1ea504a","type":"text","text":"### 03.1　[[状态转移矩阵]]\n\n初始状态如何传递到下一时刻？","x":319,"y":-507,"width":342,"height":128,"color":"#3676AF"},
-		{"id":"4d520918b8d25588","type":"text","text":"- [[状态转移矩阵#定义与基本性质|定义与基本性质]]\n- [[状态转移矩阵#初值、复合与逆|初值性质与复合律]]\n- 逆矩阵性质","x":760,"y":-507,"width":450,"height":128},
-		{"id":"a23cb04c81d3546f","type":"text","text":"### 03.2　连续线性定常系统\n\n如何分别计算初值和输入的作用？","x":319,"y":-317,"width":342,"height":128,"color":"#3676AF"},
-		{"id":"9664c89a8b555744","type":"text","text":"[[齐次状态方程与响应分解#怎样判断齐次|齐次状态方程　·　非齐次状态方程]]  \n[[矩阵指数]]与[[齐次状态方程与响应分解#零状态响应|卷积积分]]","x":760,"y":-345,"width":450,"height":82},
-		{"id":"ac796f79e7a35a2b","type":"text","text":"[[矩阵指数#拉普拉斯逆变换法|拉普拉斯变换法]]　·　[[矩阵指数#对角化法|对角化法]]  \n[[矩阵指数#Jordan 分解法|Jordan 分解法]]　·　Cayley-Hamilton 法","x":760,"y":-243,"width":450,"height":82},
-		{"id":"f6f84fc5769155cc","type":"text","text":"### 03.3　线性时变系统\n\n系统矩阵随时间变化时如何求解？","x":319,"y":-127,"width":342,"height":128,"color":"#3676AF"},
-		{"id":"555c0688a65e5775","type":"text","text":"- 基本解矩阵\n- [[状态转移矩阵#定常与时变|状态转移矩阵]]（定常且 $t_0=0$ 时为 $e^{At}$）\n- Peano-Baker 级数","x":760,"y":-127,"width":450,"height":128},
-		{"id":"ca12d6d43cd85dda","type":"text","text":"### 03.4　离散时间系统\n\n如何由初值递推到第 k 步？","x":319,"y":35,"width":342,"height":128,"color":"#3676AF"},
-		{"id":"b1e8b942f6ad5789","type":"text","text":"- 差分方程\n- 递推法与矩阵幂\n- Z 变换法","x":760,"y":35,"width":450,"height":128},
-		{"id":"411d5e65b8e45306","type":"text","text":"### 03.5　连续系统离散化\n\n采样会如何改变系统模型？","x":319,"y":197,"width":342,"height":128,"color":"#3676AF"},
-		{"id":"a6de411e1bce5fc6","type":"text","text":"- 采样与零阶保持\n- 精确离散化\n- 连续与离散极点映射","x":760,"y":197,"width":450,"height":128},
-		{"id":"ffacd047b9c45c30","type":"text","text":"### 03.6　动态响应\n\n怎样区分响应的来源和变化过程？","x":319,"y":369,"width":342,"height":128,"color":"#3676AF"},
-		{"id":"e84179bae8195ba5","type":"text","text":"- [[齐次状态方程与响应分解#零输入响应|零输入响应]]\n- [[齐次状态方程与响应分解#零状态响应|零状态响应]]\n- 脉冲响应与[[Exercise-2 第4题 · 李雅普诺夫方程与阶跃响应#考试步骤|阶跃响应]]\n- 暂态与稳态性能","x":760,"y":359,"width":450,"height":148},
-		{"id":"49e77568eb904bad","type":"text","text":"**[[矩阵指数#对角化法|对角化法]]**  \n① 解 $\\det(\\lambda I-A)=0$，再对每个特征值解 $(A-\\lambda I)p=0$。\n\n| 互异根 | 有重根 |\n| --- | --- |\n| ② 每个根取一个非零解 $p_i$ 作为特征向量。 | ② 对 $k$ 重根，若自由变量少于 $k$ 个，改用 [[矩阵指数#Jordan 分解法\\|Jordan 法]]。 |\n| ③ 不同根对应的 $n$ 个特征向量必线性无关，可直接作为 $P$ 的列。 | ③ 若有 $k$ 个自由变量，轮流取一个为 1、其余为 0，得到 $k$ 个线性无关的特征向量。 |\n\n④ 按列组成 $P=[p_1,\\ldots,p_n]$，求 $P^{-1}$。特征值与各列一一对应，重根按重数重复。  \n⑤ 计算 $e^{At}=P\\,\\operatorname{diag}(e^{\\lambda_1 t},\\ldots,e^{\\lambda_n t})P^{-1}$。","x":1400,"y":-507,"width":840,"height":296},
-		{"id":"5236c343ebda7313","type":"text","text":"**[[矩阵指数#拉普拉斯逆变换法|拉普拉斯变换法]]**　（二阶矩阵常用）  \n① 将 $d(s)=\\det(sI-A)$ 因式分解，求 $F(s)=(sI-A)^{-1}$。\n\n| 互异根 | 有重根 |\n| --- | --- |\n| ② 对每个元素，按各根拆成 $\\sum_i\\frac{a_i}{s-\\lambda_i}$。 | ② 先逐元素约分。若仍有 $m$ 阶极点，列出从 1 阶到 $m$ 阶的各项。 |\n| ③ 两边乘 $s-\\lambda_i$，再令 $s=\\lambda_i$ 求 $a_i$。 | ③ 二阶极点对应 $\\frac{a}{s-\\lambda}+\\frac{b}{(s-\\lambda)^2}$，通分后比较系数。 |\n| ④ 逐项逆变换，$\\frac{a_i}{s-\\lambda_i}\\mapsto a_i e^{\\lambda_i t}$。 | ④ 一阶项按左栏处理，二阶项 $\\frac{b}{(s-\\lambda)^2}\\mapsto bt e^{\\lambda t}$。 |\n\n⑤ 将各元素的结果放回原位置，得到 $e^{At}=\\mathcal L^{-1}\\{F(s)\\}$。","x":1400,"y":-161,"width":840,"height":320}
+		{"id":"62d8c0c2e1ea504a","type":"text","text":"### 03.1　[[状态转移矩阵]]\n\n初始状态如何传递到下一时刻？","x":319,"y":-789,"width":342,"height":128,"color":"#3676AF"},
+		{"id":"4d520918b8d25588","type":"text","text":"**已知初值，先求状态转移矩阵**\n\n[[状态转移矩阵#定义与基本性质|读懂每一列]]　·　[[状态转移矩阵#初值、复合与逆|初值、复合与逆]]\n\n[[状态转移矩阵#验算|怎样检查计算结果]]","x":760,"y":-798,"width":476,"height":146},
+		{"id":"a23cb04c81d3546f","type":"text","text":"### 03.2　连续线性定常系统\n\n如何分别计算初值和输入的作用？","x":319,"y":-310,"width":342,"height":128,"color":"#3676AF"},
+		{"id":"9664c89a8b555744","type":"text","text":"**初值与输入分开算**\n\n[[齐次状态方程与响应分解#怎样判断齐次|齐次的条件]]　·　[[齐次状态方程与响应分解#零输入响应|零输入响应]]　·　[[齐次状态方程与响应分解#零状态响应|卷积积分]]","x":760,"y":-497,"width":476,"height":124},
+		{"id":"ac796f79e7a35a2b","type":"text","text":"**怎样手算矩阵指数？**\n\n[[矩阵指数#对角化法|可对角化]]　·　[[矩阵指数#拉普拉斯逆变换法|逆矩阵易求，试拉氏法]]\n\n[[矩阵指数#Jordan 分解法|按约旦块求解]]　·　Cayley-Hamilton 法\n\n[[例3 · 三阶矩阵指数的两种求法|例 3 · 对角化与拉氏法对照]]","x":760,"y":-199,"width":476,"height":208},
+		{"id":"f6f84fc5769155cc","type":"text","text":"### 03.3　线性时变系统\n\n系统矩阵随时间变化时如何求解？","x":319,"y":44,"width":342,"height":128,"color":"#3676AF"},
+		{"id":"555c0688a65e5775","type":"text","text":"[[状态转移矩阵#定常与时变|时变系统要保留两个时刻]]\n\n基本解矩阵　·　Peano-Baker 级数","x":760,"y":49,"width":476,"height":124},
+		{"id":"ca12d6d43cd85dda","type":"text","text":"### 03.4　离散时间系统\n\n如何由初值递推到第 k 步？","x":319,"y":231,"width":342,"height":128,"color":"#3676AF"},
+		{"id":"b1e8b942f6ad5789","type":"text","text":"从差分方程出发，用矩阵幂逐步递推。\n\n递推法　·　Z 变换法","x":760,"y":237,"width":476,"height":116},
+		{"id":"411d5e65b8e45306","type":"text","text":"### 03.5　连续系统离散化\n\n采样会如何改变系统模型？","x":319,"y":418,"width":342,"height":128,"color":"#3676AF"},
+		{"id":"a6de411e1bce5fc6","type":"text","text":"采样与零阶保持　·　精确离散化\n\n连续与离散极点映射　·　[[05 · 稳定性理论.canvas|离散系统怎样判稳]]","x":760,"y":424,"width":476,"height":116},
+		{"id":"ffacd047b9c45c30","type":"text","text":"### 03.6　动态响应\n\n怎样区分响应的来源和变化过程？","x":319,"y":633,"width":342,"height":128,"color":"#3676AF"},
+		{"id":"e84179bae8195ba5","type":"text","text":"**暂态由哪些时间函数组成？**\n\n[[约旦块与运动模态#为什么会多出一个 t|重根和时间因子]]　·　[[连续线性定常系统的特征值判据|模态是否衰减]]\n\n[[齐次状态方程与响应分解#全响应|零输入与零状态叠加]]　·　脉冲响应与[[Exercise-2 第4题 · 李雅普诺夫方程与阶跃响应#考试步骤|阶跃响应]]\n\n暂态与稳态性能","x":760,"y":601,"width":476,"height":192},
+		{"id":"49e77568eb904bad","type":"file","file":"学科/现代控制理论/知识点/矩阵指数.md","x":1420,"y":-242,"width":556,"height":294},
+		{"id":"5236c343ebda7313","type":"file","file":"学科/现代控制理论/知识点/约旦块与运动模态.md","x":1420,"y":398,"width":556,"height":338},
+		{"id":"6db324d5b49db2d9","type":"file","file":"学科/现代控制理论/知识点/状态转移矩阵.md","x":1420,"y":-900,"width":556,"height":266},
+		{"id":"875fcfdbc2b2977a","type":"file","file":"学科/现代控制理论/知识点/齐次状态方程与响应分解.md","x":1420,"y":-561,"width":556,"height":266}
 	],
 	"edges":[
 		{"id":"9b514ccb25b4517f","fromNode":"fe2f4232af045714","fromSide":"right","toNode":"62d8c0c2e1ea504a","toSide":"left","toEnd":"none","color":"#3676AF"},
@@ -31,7 +33,9 @@
 		{"id":"5fe1bce113a755c7","fromNode":"411d5e65b8e45306","fromSide":"right","toNode":"a6de411e1bce5fc6","toSide":"left","toEnd":"none","color":"#3676AF"},
 		{"id":"a49b53295bff5326","fromNode":"fe2f4232af045714","fromSide":"right","toNode":"ffacd047b9c45c30","toSide":"left","toEnd":"none","color":"#3676AF"},
 		{"id":"0c06e36cac8d590b","fromNode":"ffacd047b9c45c30","fromSide":"right","toNode":"e84179bae8195ba5","toSide":"left","toEnd":"none","color":"#3676AF"},
-		{"id":"e37508be2e3d7cc5","fromNode":"ac796f79e7a35a2b","fromSide":"right","toNode":"49e77568eb904bad","toSide":"left"},
-		{"id":"f89a652b5d1218de","fromNode":"ac796f79e7a35a2b","fromSide":"right","toNode":"5236c343ebda7313","toSide":"left"}
+		{"id":"e37508be2e3d7cc5","fromNode":"ac796f79e7a35a2b","fromSide":"right","toNode":"49e77568eb904bad","toSide":"left","color":"#3676AF","label":"选算法"},
+		{"id":"c8710735a113da7a","fromNode":"4d520918b8d25588","fromSide":"right","toNode":"6db324d5b49db2d9","toSide":"left","color":"#3676AF","label":"传递初值"},
+		{"id":"eb7c106aa6b177dc","fromNode":"9664c89a8b555744","fromSide":"right","toNode":"875fcfdbc2b2977a","toSide":"left","color":"#3676AF","label":"分清来源"},
+		{"id":"b6c6f2c59c97e648","fromNode":"e84179bae8195ba5","fromSide":"right","toNode":"5236c343ebda7313","toSide":"left","color":"#3676AF","label":"读出模态"}
 	]
 }
