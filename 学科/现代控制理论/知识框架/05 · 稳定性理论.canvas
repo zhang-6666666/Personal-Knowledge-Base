@@ -16,8 +16,7 @@
 		{"id":"2e414bcdb3fb59fc","type":"text","text":"- 连续系统矩阵方程　·　[[Exercise-2 第4题 · 李雅普诺夫方程与阶跃响应#考试步骤|第 4 题]]\n- 离散系统 Stein 方程\n- 正定解与稳定性","x":760,"y":253,"width":450,"height":128},
 		{"id":"653a2444ce3b50e6","type":"text","text":"### 05.6　[[LaSalle 不变性原理]]\n\n导数为零时轨迹能一直留在哪里？","x":319,"y":425,"width":342,"height":128,"color":"#7756AD"},
 		{"id":"12e7225491b15e12","type":"text","text":"- 正不变集\n- 零导数集\n- [[最大不变集]]　·　[[例5-4、5-5 · 李雅普诺夫直接法与 LaSalle 判稳#考试步骤|例 5-4、5-5]]\n- 全局渐近稳定性　·　[[Exercise-2 第2题 · 非线性系统稳定性#考试步骤|第 2 题]]　·　[[第2题 · 稳定性判定思维导图.canvas|解题导图]]","x":760,"y":415,"width":450,"height":148},
-		{"id":"5067485d94f67143","type":"text","text":"### [[Krasovskii 法|克拉索夫斯基法]]\n\n取 $V=f^Tf$，令 $F=\\partial f/\\partial x$。\n\n$\\dot V=f^T(F^T+F)f$。在原点附近检查 $V$ 正定及 $F^T+F\\prec0$，可证原点渐近稳定。\n\n[[Krasovskii 法#二阶矩阵怎样判负定|二阶负定判据]]　·　[[Krasovskii 法例题 · 判据不满足时如何判稳#考试步骤|反例答卷]]　·　[[Exercise-2 第3题 · Krasovskii 法求参数范围#考试步骤|参数题]]","x":1600,"y":60,"width":510,"height":236,"color":"#7756AD"},
-		{"id":"230f7841376eb304","type":"file","file":"学科/现代控制理论/例题/Krasovskii 法例题 · 判据不满足时如何判稳.md","subpath":"#判据未通过，原点仍渐近稳定","x":1600,"y":-499,"width":510,"height":390}
+		{"id":"230f7841376eb304","type":"file","file":"学科/现代控制理论/知识点/Krasovskii 法.md","x":1700,"y":-316,"width":360,"height":494}
 	],
 	"edges":[
 		{"id":"ef8cbb43c64e5f74","fromNode":"fe4dea9d8ba853b3","fromSide":"right","toNode":"f0ef343942b55001","toSide":"left","toEnd":"none","color":"#7756AD"},
@@ -35,8 +34,7 @@
 		{"id":"0cf31a1b207655c6","fromNode":"9e032d1847b95707","fromSide":"right","toNode":"2e414bcdb3fb59fc","toSide":"left","toEnd":"none","color":"#7756AD"},
 		{"id":"228b6b99f3dd5159","fromNode":"fe4dea9d8ba853b3","fromSide":"right","toNode":"653a2444ce3b50e6","toSide":"left","toEnd":"none","color":"#7756AD"},
 		{"id":"2b63440303505170","fromNode":"653a2444ce3b50e6","fromSide":"right","toNode":"12e7225491b15e12","toSide":"left","toEnd":"none","color":"#7756AD"},
-		{"id":"992e1b7081fe1acc","fromNode":"82200bc38cb054e8","fromSide":"right","toNode":"5067485d94f67143","toSide":"left","color":"#7756AD","label":"构造候选函数"},
-		{"id":"be96162b80de576f","fromNode":"5067485d94f67143","fromSide":"top","toNode":"230f7841376eb304","toSide":"bottom","color":"#7756AD","label":"负定条件未通过"},
-		{"id":"d48b0b85ca1538ff","fromNode":"c2e159d9872e5450","fromSide":"right","toNode":"230f7841376eb304","toSide":"left","color":"#7756AD","label":"用特征值验证"}
+		{"id":"d48b0b85ca1538ff","fromNode":"c2e159d9872e5450","fromSide":"right","toNode":"230f7841376eb304","toSide":"left","color":"#7756AD","label":"用特征值复核"},
+		{"id":"992e1b7081fe1acc","fromNode":"82200bc38cb054e8","fromSide":"right","toNode":"230f7841376eb304","toSide":"left","color":"#7756AD","label":"如何选取 V"}
 	]
 }
