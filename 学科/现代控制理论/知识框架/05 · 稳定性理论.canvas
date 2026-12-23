@@ -11,11 +11,11 @@
 		{"id":"4b1eb9d6a25c5119","type":"text","x":760,"y":-127,"width":450,"height":128,"text":"- 间接法与局部线性化\n- 雅可比矩阵[[特征值]]\n- [[线性化判稳的边界|临界情形与判据局限]]"},
 		{"id":"d68679d5ce405cbb","type":"text","x":319,"y":63,"width":342,"height":128,"text":"### 05.4　[[李雅普诺夫直接法|李雅普诺夫第二法]]\n\n怎样构造函数并判断它是否下降？","color":"#7756AD"},
 		{"id":"e3ce54b953de50ba","type":"text","x":760,"y":35,"width":450,"height":82,"text":"正定性与负定性  \n[[正定性与径向无界性|径向无界性]]　·　沿系统轨迹求导"},
-		{"id":"82200bc38cb054e8","type":"text","x":760,"y":137,"width":450,"height":82,"text":"能量函数法　·　变量梯度法  \nKrasovskii 法　·　[[Exercise-2 第3题 · Krasovskii 法求参数范围#考试步骤|第 3 题]]"},
+		{"id":"82200bc38cb054e8","type":"text","x":760,"y":137,"width":450,"height":82,"text":"能量函数法　·　变量梯度法　·　[[例5-4、5-5 · 李雅普诺夫直接法与 LaSalle 判稳#考试步骤|例 5-4、5-5]]  \nKrasovskii 法　·　[[Exercise-2 第3题 · Krasovskii 法求参数范围#考试步骤|第 3 题]]"},
 		{"id":"9e032d1847b95707","type":"text","x":319,"y":253,"width":342,"height":128,"text":"### 05.5　李雅普诺夫方程\n\n怎样用矩阵方程判定线性系统稳定？","color":"#7756AD"},
 		{"id":"2e414bcdb3fb59fc","type":"text","x":760,"y":253,"width":450,"height":128,"text":"- 连续系统矩阵方程　·　[[Exercise-2 第4题 · 李雅普诺夫方程与阶跃响应#考试步骤|第 4 题]]\n- 离散系统 Stein 方程\n- 正定解与稳定性"},
 		{"id":"653a2444ce3b50e6","type":"text","x":319,"y":425,"width":342,"height":128,"text":"### 05.6　[[LaSalle 不变性原理]]\n\n导数为零时轨迹能一直留在哪里？","color":"#7756AD"},
-		{"id":"12e7225491b15e12","type":"text","x":760,"y":415,"width":450,"height":148,"text":"- 正不变集\n- 零导数集\n- [[最大不变集]]\n- 全局渐近稳定性　·　[[Exercise-2 第2题 · 非线性系统稳定性#考试步骤|第 2 题]]　·　[[第2题 · 稳定性判定思维导图.canvas|解题导图]]"}
+		{"id":"12e7225491b15e12","type":"text","x":760,"y":415,"width":450,"height":148,"text":"- 正不变集\n- 零导数集\n- [[最大不变集]]　·　[[例5-4、5-5 · 李雅普诺夫直接法与 LaSalle 判稳#考试步骤|例 5-4、5-5]]\n- 全局渐近稳定性　·　[[Exercise-2 第2题 · 非线性系统稳定性#考试步骤|第 2 题]]　·　[[第2题 · 稳定性判定思维导图.canvas|解题导图]]"}
 	],
 	"edges":[
 		{"id":"ef8cbb43c64e5f74","fromNode":"fe4dea9d8ba853b3","fromSide":"right","fromEnd":"none","toNode":"f0ef343942b55001","toSide":"left","toEnd":"none","color":"#7756AD"},
