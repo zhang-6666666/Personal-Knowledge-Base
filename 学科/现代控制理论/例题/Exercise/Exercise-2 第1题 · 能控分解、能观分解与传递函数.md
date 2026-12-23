@@ -46,13 +46,20 @@ $$
 
 $$
 P_c=[e_1\;\;e_3\;\;e_2],\qquad P_c^{-1}=P_c^T,\qquad
-z=P_c^Tx=\begin{bmatrix}x_1\\x_3\\x_2\end{bmatrix}.
+x=P_c\bar x.
 $$
 
 $$
-P_c^TAP_c=\begin{bmatrix}-1&0&1\\0&2&0\\0&0&-1\end{bmatrix},
-\quad P_c^TB=\begin{bmatrix}1\\1\\0\end{bmatrix},
-\quad CP_c=\begin{bmatrix}0&1&1\end{bmatrix}.
+\bar x=P_c^Tx=\begin{bmatrix}x_1\\x_3\\x_2\end{bmatrix}.
+$$
+
+$$
+\bar A=P_c^TAP_c=\begin{bmatrix}-1&0&1\\0&2&0\\0&0&-1\end{bmatrix},
+$$
+
+$$
+\bar B=P_c^TB=\begin{bmatrix}1\\1\\0\end{bmatrix},
+\quad \bar C=CP_c=\begin{bmatrix}0&1&1\end{bmatrix}.
 $$
 
 **3. Write the two subsystems.**<br>
@@ -60,16 +67,16 @@ $$
 
 $$
 \begin{aligned}
-z_c&=(x_1,x_3)^T,\qquad z_{\bar c}=x_2,\\
-\dot z_c&=\begin{bmatrix}-1&0\\0&2\end{bmatrix}z_c+
-\begin{bmatrix}1\\0\end{bmatrix}z_{\bar c}
+\bar x_c&=(x_1,x_3)^T,\qquad \bar x_{\bar c}=x_2,\\
+\dot{\bar x}_c&=\begin{bmatrix}-1&0\\0&2\end{bmatrix}\bar x_c+
+\begin{bmatrix}1\\0\end{bmatrix}\bar x_{\bar c}
 +\begin{bmatrix}1\\1\end{bmatrix}u,\\
-\dot z_{\bar c}&=-z_{\bar c},\qquad
-y=\begin{bmatrix}0&1\end{bmatrix}z_c+z_{\bar c}.
+\dot{\bar x}_{\bar c}&=-\bar x_{\bar c},\qquad
+y=\begin{bmatrix}0&1\end{bmatrix}\bar x_c+\bar x_{\bar c}.
 \end{aligned}
 $$
 
-The pair $(A_c,B_c)$ has controllability rank two. The input cannot affect $z_{\bar c}$.<br>
+The pair $(\bar A_c,\bar B_c)$ has controllability rank two. The input cannot affect $\bar x_{\bar c}$.<br>
 <span style="color:var(--text-muted, #858b96);font-size:0.92em">（能控部分的能控矩阵秩为 2，输入无法影响不能控状态 x₂。）</span>
 
 **(b) 1. Find the unobservable subspace.**<br>
@@ -96,13 +103,20 @@ $$
 
 $$
 P_o=[e_2\;\;e_3\;\;e_1],\qquad P_o^{-1}=P_o^T,\qquad
-w=P_o^Tx=\begin{bmatrix}x_2\\x_3\\x_1\end{bmatrix}.
+x=P_o\bar x.
 $$
 
 $$
-P_o^TAP_o=\begin{bmatrix}-1&0&0\\0&2&0\\1&0&-1\end{bmatrix},
-\quad P_o^TB=\begin{bmatrix}0\\1\\1\end{bmatrix},
-\quad CP_o=\begin{bmatrix}1&1&0\end{bmatrix}.
+\bar x=P_o^Tx=\begin{bmatrix}x_2\\x_3\\x_1\end{bmatrix}.
+$$
+
+$$
+\bar A=P_o^TAP_o=\begin{bmatrix}-1&0&0\\0&2&0\\1&0&-1\end{bmatrix},
+$$
+
+$$
+\bar B=P_o^TB=\begin{bmatrix}0\\1\\1\end{bmatrix},
+\quad \bar C=CP_o=\begin{bmatrix}1&1&0\end{bmatrix}.
 $$
 
 **3. Write the two subsystems.**<br>
@@ -110,15 +124,15 @@ $$
 
 $$
 \begin{aligned}
-w_o&=(x_2,x_3)^T,\qquad w_{\bar o}=x_1,\\
-\dot w_o&=\begin{bmatrix}-1&0\\0&2\end{bmatrix}w_o
+\bar x_o&=(x_2,x_3)^T,\qquad \bar x_{\bar o}=x_1,\\
+\dot{\bar x}_o&=\begin{bmatrix}-1&0\\0&2\end{bmatrix}\bar x_o
 +\begin{bmatrix}0\\1\end{bmatrix}u,\qquad
-y=\begin{bmatrix}1&1\end{bmatrix}w_o,\\
-\dot w_{\bar o}&=\begin{bmatrix}1&0\end{bmatrix}w_o-w_{\bar o}+u.
+y=\begin{bmatrix}1&1\end{bmatrix}\bar x_o,\\
+\dot{\bar x}_{\bar o}&=\begin{bmatrix}1&0\end{bmatrix}\bar x_o-\bar x_{\bar o}+u.
 \end{aligned}
 $$
 
-The observable block has observability rank two. The state $w_{\bar o}$ affects neither $w_o$ nor $y$.<br>
+The observable block has observability rank two. The state $\bar x_{\bar o}$ affects neither $\bar x_o$ nor $y$.<br>
 <span style="color:var(--text-muted, #858b96);font-size:0.92em">（能观部分的能观矩阵秩为 2，不能观状态 x₁ 不影响能观状态和输出。）</span>
 
 **(c) Find the transfer function with zero initial conditions.**<br>
